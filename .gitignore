@@ -25,7 +25,8 @@ data/processed/*.csv
 data/processed/*.json
 data/rejected/*.csv
 data/rejected/*.json
-output/charts/*.png
+# Keep generated PNG charts tracked for GitHub README preview
+!output/charts/*.png
 output/charts/*.svg
 output/reports/*.csv
 output/reports/*.json

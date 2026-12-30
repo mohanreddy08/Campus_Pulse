@@ -158,7 +158,26 @@ Original raw files are **never modified or overwritten**.
 
 ---
 
-## 10. Report & Output Locations
+## 10. Visual Insights (`output/charts/`)
+
+### Top 5 Best-Selling Items
+![Top 5 Best-Selling Food Items](output/charts/top_selling_items.png)
+
+### Daily Revenue Trend
+![Daily Canteen Revenue Trend](output/charts/daily_sales_trend.png)
+
+### Category-Wise Revenue
+![Category-Wise Revenue Contribution](output/charts/category_revenue.png)
+
+### Prepared vs. Sold vs. Unsold Food Quantities
+![Prepared vs Sold vs Unsold Quantities](output/charts/food_wastage.png)
+
+### Waiting Time vs. Student Rating
+![Waiting Time vs Student Rating](output/charts/waiting_time_rating.png)
+
+---
+
+## 11. Report & Output Locations
 
 - **Executive HTML Report (offline, embedded charts):** [output/reports/campus_pulse_report.html](file:///D:/Campus_Pulse/output/reports/campus_pulse_report.html)
 - **Executive PDF Report (6 pages, embedded charts):** [output/reports/campus_pulse_report.pdf](file:///D:/Campus_Pulse/output/reports/campus_pulse_report.pdf)
@@ -169,7 +188,7 @@ Original raw files are **never modified or overwritten**.
 
 ---
 
-## 11. Testing Instructions
+## 12. Testing Instructions
 
 Run the complete `pytest` test suite covering duplicate detection, invalid ratings, negative quantities, invalid dates, revenue & unsold calculations, SQLite insertion, constraints, repeated idempotent runs, missing input files, and report generation:
 
