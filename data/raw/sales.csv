@@ -1,0 +1,153 @@
+transaction_id,order_date,order_time,item,category,quantity,unit_price,sold_quantity,prepared_quantity,time_slot
+TXN0001,2026-11-02,07:08:00,Coffee,Beverages,29,15,29,40,Breakfast
+TXN0002,2026-11-02,07:47:00,Dosa,Meals,31,40,31,31,Breakfast
+TXN0003,2026-11-02,07:37:00,Tea,Beverages,53,10,53,89,Breakfast
+TXN0004,2026-11-02,07:01:00,Veg Puff,Snacks,17,20,17,52,Breakfast
+TXN0005,2026-11-02,12:44:00,Fried Rice,Meals,42,75,42,60,Lunch
+TXN0006,2026-11-02,12:28:00,Lemon Juice,Beverages,49,25,49,59,Lunch
+TXN0007,2026-11-02,12:48:00,Veg Biryani,Meals,37,85,37,62,Lunch
+TXN0008,2026-11-02,12:17:00,Buttermilk,Beverages,35,20,35,35,Lunch
+TXN0009,2026-11-02,16:54:00,Tea,Beverages,61,10,61,61,Evening
+TXN0010,2026-11-02,16:16:00,Coffee,Beverages,47,15,47,47,Evening
+TXN0011,2026-11-02,16:34:00,Noodles,Snacks,27,50,27,27,Evening
+TXN0012,2026-11-02,16:05:00,Samosa,Snacks,62,15,62,62,Evening
+TXN0013,2026-11-03,07:45:00,Idli,Meals,60,30,60,91,Breakfast
+TXN0014,2026-11-03,07:42:00,Dosa,Meals,17,40,17,29,Breakfast
+TXN0015,2026-11-03,07:05:00,Coffee,Beverages,33,15,33,39,Breakfast
+TXN0016,2026-11-03,07:24:00,Tea,Beverages,54,10,54,69,Breakfast
+TXN0017,2026-11-03,12:17:00,Buttermilk,Beverages,43,20,43,47,Lunch
+TXN0018,2026-11-03,12:10:00,Chicken Biryani,Meals,59,110,59,59,Lunch
+TXN0019,2026-11-03,12:29:00,Veg Meals,Meals,70,60,70,89,Lunch
+TXN0020,2026-11-03,12:44:00,Lemon Juice,Beverages,47,25,47,49,Lunch
+TXN0021,2026-11-03,16:17:00,Coffee,Beverages,40,15,40,45,Evening
+TXN0022,2026-11-03,16:58:00,Fruit Bowl,Snacks,28,30,28,29,Evening
+TXN0023,2026-11-03,16:13:00,Noodles,Snacks,35,50,35,61,Evening
+TXN0024,2026-11-03,16:56:00,Samosa,Snacks,73,15,73,86,Evening
+TXN0025,2026-11-04,07:34:00,Tea,Beverages,70,10,70,70,Breakfast
+TXN0026,2026-11-04,07:27:00,Idli,Meals,71,30,71,71,Breakfast
+TXN0027,2026-11-04,07:23:00,Veg Puff,Snacks,40,20,40,62,Breakfast
+TXN0028,2026-11-04,07:32:00,Dosa,Meals,23,40,23,39,Breakfast
+TXN0029,2026-11-04,12:27:00,Chicken Biryani,Meals,73,110,73,95,Lunch
+TXN0030,2026-11-04,12:24:00,Veg Biryani,Meals,30,85,30,63,Lunch
+TXN0031,2026-11-04,12:16:00,Lemon Juice,Beverages,57,25,57,63,Lunch
+TXN0032,2026-11-04,12:46:00,Buttermilk,Beverages,30,20,30,60,Lunch
+TXN0033,2026-11-04,16:27:00,Fruit Bowl,Snacks,32,30,32,32,Evening
+TXN0034,2026-11-04,16:00:00,Veg Puff,Snacks,35,20,35,35,Evening
+TXN0035,2026-11-04,16:48:00,Noodles,Snacks,41,50,41,41,Evening
+TXN0036,2026-11-04,16:58:00,Sandwich,Snacks,36,35,36,36,Evening
+TXN0037,2026-11-05,07:48:00,Dosa,Meals,34,40,34,34,Breakfast
+TXN0038,2026-11-05,07:49:00,Veg Puff,Snacks,35,20,35,35,Breakfast
+TXN0039,2026-11-05,07:38:00,Coffee,Beverages,15,15,15,58,Breakfast
+TXN0040,2026-11-05,07:01:00,Tea,Beverages,75,10,75,75,Breakfast
+TXN0041,2026-11-05,12:05:00,Chicken Biryani,Meals,70,110,70,70,Lunch
+TXN0042,2026-11-05,12:49:00,Fried Rice,Meals,32,75,32,56,Lunch
+TXN0043,2026-11-05,12:30:00,Lemon Juice,Beverages,33,25,33,33,Lunch
+TXN0044,2026-11-05,12:33:00,Buttermilk,Beverages,34,20,34,60,Lunch
+TXN0045,2026-11-05,16:42:00,Coffee,Beverages,40,15,40,44,Evening
+TXN0046,2026-11-05,16:57:00,Samosa,Snacks,76,15,76,78,Evening
+TXN0047,2026-11-05,16:07:00,Sandwich,Snacks,43,35,43,58,Evening
+TXN0048,2026-11-05,16:04:00,Veg Puff,Snacks,29,20,29,40,Evening
+TXN0049,2026-11-06,07:00:00,Dosa,Meals,29,40,29,62,Breakfast
+TXN0050,2026-11-06,07:03:00,Coffee,Beverages,29,15,29,29,Breakfast
+TXN0051,2026-11-06,07:57:00,Veg Puff,Snacks,19,20,19,39,Breakfast
+TXN0052,2026-11-06,07:04:00,Idli,Meals,57,30,57,57,Breakfast
+TXN0053,2026-11-06,12:46:00,Veg Meals,Meals,68,60,68,68,Lunch
+TXN0054,2026-11-06,12:15:00,Lemon Juice,Beverages,61,25,61,61,Lunch
+TXN0055,2026-11-06,12:06:00,Fried Rice,Meals,49,75,49,55,Lunch
+TXN0056,2026-11-06,12:22:00,Veg Biryani,Meals,31,85,31,31,Lunch
+TXN0057,2026-11-06,16:46:00,Veg Puff,Snacks,28,20,28,28,Evening
+TXN0058,2026-11-06,16:15:00,Tea,Beverages,54,10,54,76,Evening
+TXN0059,2026-11-06,16:34:00,Sandwich,Snacks,27,35,27,37,Evening
+TXN0060,2026-11-06,16:27:00,Samosa,Snacks,56,15,56,83,Evening
+TXN0061,2026-11-07,07:51:00,Coffee,Beverages,29,15,29,29,Breakfast
+TXN0062,2026-11-07,07:03:00,Idli,Meals,54,30,54,90,Breakfast
+TXN0063,2026-11-07,07:05:00,Veg Puff,Snacks,15,20,15,59,Breakfast
+TXN0064,2026-11-07,07:26:00,Tea,Beverages,58,10,58,70,Breakfast
+TXN0065,2026-11-07,12:24:00,Veg Biryani,Meals,35,85,35,35,Lunch
+TXN0066,2026-11-07,12:27:00,Veg Meals,Meals,71,60,71,71,Lunch
+TXN0067,2026-11-07,12:09:00,Buttermilk,Beverages,60,20,60,60,Lunch
+TXN0068,2026-11-07,12:03:00,Chicken Biryani,Meals,67,110,67,67,Lunch
+TXN0069,2026-11-07,16:37:00,Noodles,Snacks,18,50,18,28,Evening
+TXN0070,2026-11-07,16:58:00,Veg Puff,Snacks,47,20,47,55,Evening
+TXN0071,2026-11-07,16:03:00,Sandwich,Snacks,25,35,25,58,Evening
+TXN0072,2026-11-07,16:54:00,Samosa,Snacks,53,15,53,87,Evening
+TXN0073,2026-11-08,07:07:00,Veg Puff,Snacks,40,20,40,40,Breakfast
+TXN0074,2026-11-08,07:37:00,Coffee,Beverages,30,15,30,61,Breakfast
+TXN0075,2026-11-08,07:39:00,Tea,Beverages,50,10,50,93,Breakfast
+TXN0076,2026-11-08,07:42:00,Idli,Meals,60,30,60,60,Breakfast
+TXN0077,2026-11-08,12:25:00,Fried Rice,Meals,39,75,39,45,Lunch
+TXN0078,2026-11-08,12:20:00,Veg Meals,Meals,63,60,63,63,Lunch
+TXN0079,2026-11-08,12:39:00,Chicken Biryani,Meals,59,110,59,59,Lunch
+TXN0080,2026-11-08,12:34:00,Veg Biryani,Meals,27,85,27,61,Lunch
+TXN0081,2026-11-08,16:18:00,Coffee,Beverages,38,15,38,40,Evening
+TXN0082,2026-11-08,16:53:00,Samosa,Snacks,65,15,65,65,Evening
+TXN0083,2026-11-08,16:39:00,Noodles,Snacks,34,50,34,59,Evening
+TXN0084,2026-11-08,16:42:00,Fruit Bowl,Snacks,15,30,15,58,Evening
+TXN0085,2026-11-09,07:07:00,Dosa,Meals,31,40,31,33,Breakfast
+TXN0086,2026-11-09,07:09:00,Idli,Meals,61,30,61,61,Breakfast
+TXN0087,2026-11-09,07:38:00,Coffee,Beverages,33,15,33,42,Breakfast
+TXN0088,2026-11-09,07:13:00,Tea,Beverages,68,10,68,68,Breakfast
+TXN0089,2026-11-09,12:53:00,Buttermilk,Beverages,30,20,30,30,Lunch
+TXN0090,2026-11-09,12:21:00,Veg Meals,Meals,55,60,55,72,Lunch
+TXN0091,2026-11-09,12:10:00,Chicken Biryani,Meals,63,110,63,63,Lunch
+TXN0092,2026-11-09,12:35:00,Fried Rice,Meals,53,75,53,53,Lunch
+TXN0093,2026-11-09,16:35:00,Noodles,Snacks,48,50,48,48,Evening
+TXN0094,2026-11-09,16:08:00,Tea,Beverages,64,10,64,64,Evening
+TXN0095,2026-11-09,16:23:00,Sandwich,Snacks,27,35,27,27,Evening
+TXN0096,2026-11-09,16:13:00,Veg Puff,Snacks,27,20,27,27,Evening
+TXN0097,2026-11-10,07:59:00,Coffee,Beverages,24,15,24,64,Breakfast
+TXN0098,2026-11-10,07:51:00,Tea,Beverages,58,10,58,70,Breakfast
+TXN0099,2026-11-10,07:01:00,Veg Puff,Snacks,36,20,36,36,Breakfast
+TXN0100,2026-11-10,07:50:00,Idli,Meals,66,30,66,66,Breakfast
+TXN0101,2026-11-10,12:14:00,Buttermilk,Beverages,29,20,29,49,Lunch
+TXN0102,2026-11-10,12:19:00,Lemon Juice,Beverages,37,25,37,37,Lunch
+TXN0103,2026-11-10,12:42:00,Veg Meals,Meals,67,60,67,69,Lunch
+TXN0104,2026-11-10,12:17:00,Veg Biryani,Meals,37,85,37,37,Lunch
+TXN0105,2026-11-10,16:01:00,Coffee,Beverages,36,15,36,59,Evening
+TXN0106,2026-11-10,16:11:00,Veg Puff,Snacks,31,20,31,32,Evening
+TXN0107,2026-11-10,16:02:00,Noodles,Snacks,31,50,31,62,Evening
+TXN0108,2026-11-10,16:27:00,Tea,Beverages,61,10,61,61,Evening
+TXN0109,2026-11-11,07:12:00,Coffee,Beverages,49,15,49,49,Breakfast
+TXN0110,2026-11-11,07:45:00,Idli,Meals,50,30,50,71,Breakfast
+TXN0111,2026-11-11,07:33:00,Dosa,Meals,15,40,15,52,Breakfast
+TXN0112,2026-11-11,07:46:00,Veg Puff,Snacks,58,20,58,59,Breakfast
+TXN0113,2026-11-11,12:42:00,Fried Rice,Meals,46,75,46,46,Lunch
+TXN0114,2026-11-11,12:19:00,Veg Meals,Meals,62,60,62,62,Lunch
+TXN0115,2026-11-11,12:44:00,Buttermilk,Beverages,46,20,46,51,Lunch
+TXN0116,2026-11-11,12:12:00,Veg Biryani,Meals,43,85,43,43,Lunch
+TXN0117,2026-11-11,16:53:00,Samosa,Snacks,80,15,80,80,Evening
+TXN0118,2026-11-11,16:18:00,Tea,Beverages,55,10,55,55,Evening
+TXN0119,2026-11-11,16:50:00,Sandwich,Snacks,38,35,38,38,Evening
+TXN0120,2026-11-11,16:41:00,Veg Puff,Snacks,53,20,53,62,Evening
+TXN0121,2026-11-12,07:30:00,Idli,Meals,68,30,68,68,Breakfast
+TXN0122,2026-11-12,07:05:00,Veg Puff,Snacks,35,20,35,35,Breakfast
+TXN0123,2026-11-12,07:42:00,Dosa,Meals,43,40,43,43,Breakfast
+TXN0124,2026-11-12,07:21:00,Coffee,Beverages,54,15,54,65,Breakfast
+TXN0125,2026-11-12,12:15:00,Buttermilk,Beverages,21,20,21,34,Lunch
+TXN0126,2026-11-12,12:29:00,Fried Rice,Meals,55,75,55,55,Lunch
+TXN0127,2026-11-12,12:12:00,Lemon Juice,Beverages,51,25,51,51,Lunch
+TXN0128,2026-11-12,12:15:00,Veg Biryani,Meals,49,85,49,49,Lunch
+TXN0129,2026-11-12,16:29:00,Sandwich,Snacks,36,35,36,36,Evening
+TXN0130,2026-11-12,16:15:00,Noodles,Snacks,28,50,28,28,Evening
+TXN0131,2026-11-12,16:08:00,Fruit Bowl,Snacks,32,30,32,32,Evening
+TXN0132,2026-11-12,16:35:00,Tea,Beverages,81,10,81,84,Evening
+TXN0133,2026-11-13,07:57:00,Idli,Meals,76,30,76,90,Breakfast
+TXN0134,2026-11-13,07:28:00,Coffee,Beverages,35,15,35,35,Breakfast
+TXN0135,2026-11-13,07:53:00,Dosa,Meals,30,40,30,41,Breakfast
+TXN0136,2026-11-13,07:49:00,Tea,Beverages,65,10,65,95,Breakfast
+TXN0137,2026-11-13,12:17:00,Veg Meals,Meals,59,60,59,59,Lunch
+TXN0138,2026-11-13,12:05:00,Veg Biryani,Meals,46,85,46,46,Lunch
+TXN0139,2026-11-13,12:24:00,Lemon Juice,Beverages,32,25,32,33,Lunch
+TXN0140,2026-11-13,12:26:00,Chicken Biryani,Meals,64,110,64,64,Lunch
+TXN0141,2026-11-13,16:24:00,Coffee,Beverages,38,15,38,38,Evening
+TXN0142,2026-11-13,16:54:00,Samosa,Snacks,49,15,49,92,Evening
+TXN0143,2026-11-13,16:30:00,Veg Puff,Snacks,39,20,39,61,Evening
+TXN0144,2026-11-13,16:19:00,Fruit Bowl,Snacks,25,30,25,25,Evening
+TXN0001,2026-11-02,07:08:00,Coffee,Beverages,29,15,29,40,Breakfast
+TXN_BAD001,2026-11-05,12:20:00,,Meals,10,60,10,50,Lunch
+TXN_BAD002,2026-11-06,12:30:00,Veg Meals,Meals,-4,60,-4,50,Lunch
+TXN_BAD003,2026/35/12,12:40:00,Chicken Biryani,Meals,5,110,5,50,Lunch
+TXN_BAD004,2026-11-07,13:00:00,Samosa,Snacks,8,-15,8,40,Lunch
+TXN_BAD005,2026-11-08,13:10:00,Tea,Beverages,5,10,5,3,Lunch
+TXN_BAD006,2026-11-09,18:00:00,Coffee,Beverages,6,15,6,40,Night
+TXN_BAD007,2026-11-10,16:20:00,Sandwich,Snacks,5,,5,30,Evening

@@ -1,0 +1,51 @@
+# Virtual environments
+venv/
+.venv/
+env/
+
+# Python cache & bytecode
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Local SQLite database files
+database/*.db
+database/*.db-journal
+database/*.db-wal
+database/*.db-shm
+database/*.sqlite
+database/*.sqlite3
+
+# Generated pipeline artifacts (raw data in data/raw/ stays tracked)
+data/processed/*.csv
+data/processed/*.json
+data/rejected/*.csv
+data/rejected/*.json
+output/charts/*.png
+output/charts/*.svg
+output/reports/*.csv
+output/reports/*.json
+output/reports/*.html
+output/reports/*.md
+output/reports/*.xlsx
+output/reports/*.pdf
+output/logs/*.log
+output/logs/*.txt
+
+# Keep directory placeholder files
+!.gitkeep
+
+# IDE & OS files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Environment secrets (none expected for local offline use)
+.env
+.env.*
