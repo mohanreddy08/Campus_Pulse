@@ -1,0 +1,229 @@
+2026-12-30 15:33:27 | INFO    | campus_pulse | ============================================================
+2026-12-30 15:33:27 | INFO    | campus_pulse | PIPELINE STARTED – Campus Pulse End-to-End Workflow
+2026-12-30 15:33:27 | INFO    | campus_pulse | ============================================================
+2026-12-30 15:33:27 | INFO    | campus_pulse | [Step 1/9] Loading raw datasets from D:\Campus_Pulse\data\raw
+2026-12-30 15:33:27 | INFO    | campus_pulse.file_loader | Loaded sales: 152 rows, 10 columns from sales.csv
+2026-12-30 15:33:27 | INFO    | campus_pulse.file_loader | Loaded feedback: 53 rows, 6 columns from feedback.csv
+2026-12-30 15:33:27 | INFO    | campus_pulse.file_loader | Loaded menu: 15 rows, 5 columns from menu.json
+2026-12-30 15:33:27 | INFO    | campus_pulse | Files loaded successfully | original counts: menu=15, sales=152, feedback=53
+2026-12-30 15:33:27 | INFO    | campus_pulse | [Step 2/9] Profiling raw datasets (non-destructive)
+2026-12-30 15:33:27 | INFO    | campus_pulse.file_loader | Loaded sales: 152 rows, 10 columns from sales.csv
+2026-12-30 15:33:27 | INFO    | campus_pulse.file_loader | Loaded feedback: 53 rows, 6 columns from feedback.csv
+2026-12-30 15:33:27 | INFO    | campus_pulse.file_loader | Loaded menu: 15 rows, 5 columns from menu.json
+2026-12-30 15:33:27 | INFO    | campus_pulse | Profiling completed | total detected field-level issues=15
+2026-12-30 15:33:27 | INFO    | campus_pulse | [Step 3-4/9] Validating and cleaning sales, feedback, and menu master
+2026-12-30 15:33:27 | INFO    | campus_pulse | Cleaning & validation completed | sales: accepted=144, rejected=8 | feedback: accepted=48, rejected=5 | menu: accepted=15
+2026-12-30 15:33:27 | INFO    | campus_pulse | [Step 6/9] Loading validated and rejected records into SQLite: C:\Users\mohan\AppData\Local\Temp\pytest-of-mohan\pytest-0\test_repeated_pipeline_executi0\idempotent.db
+2026-12-30 15:33:28 | INFO    | campus_pulse.database | Initialized SQLite schema from schema.sql
+2026-12-30 15:33:28 | INFO    | campus_pulse.database | Run run_20261230_100328_32d4a3 committed: menu=15, sales=144, feedback=48, rejected=13
+2026-12-30 15:33:28 | INFO    | campus_pulse | Database load verified (run_id=run_20261230_100328_32d4a3) | menu=15, sales=144, feedback=48, rejected=13, total_revenue=INR 240495.00
+2026-12-30 15:33:28 | INFO    | campus_pulse | [Step 7/9] Executing business analysis and SQL cross-verification
+2026-12-30 15:33:28 | INFO    | campus_pulse | Analysis completed | SQL cross-verification passed=True
+2026-12-30 15:33:28 | INFO    | campus_pulse | PIPELINE COMPLETED SUCCESSFULLY in 0.33 seconds (run_id=run_20261230_100328_32d4a3)
+2026-12-30 15:33:28 | INFO    | campus_pulse | ============================================================
+2026-12-30 15:33:28 | INFO    | campus_pulse | PIPELINE STARTED – Campus Pulse End-to-End Workflow
+2026-12-30 15:33:28 | INFO    | campus_pulse | ============================================================
+2026-12-30 15:33:28 | INFO    | campus_pulse | [Step 1/9] Loading raw datasets from D:\Campus_Pulse\data\raw
+2026-12-30 15:33:28 | INFO    | campus_pulse.file_loader | Loaded sales: 152 rows, 10 columns from sales.csv
+2026-12-30 15:33:28 | INFO    | campus_pulse.file_loader | Loaded feedback: 53 rows, 6 columns from feedback.csv
+2026-12-30 15:33:28 | INFO    | campus_pulse.file_loader | Loaded menu: 15 rows, 5 columns from menu.json
+2026-12-30 15:33:28 | INFO    | campus_pulse | Files loaded successfully | original counts: menu=15, sales=152, feedback=53
+2026-12-30 15:33:28 | INFO    | campus_pulse | [Step 2/9] Profiling raw datasets (non-destructive)
+2026-12-30 15:33:28 | INFO    | campus_pulse.file_loader | Loaded sales: 152 rows, 10 columns from sales.csv
+2026-12-30 15:33:28 | INFO    | campus_pulse.file_loader | Loaded feedback: 53 rows, 6 columns from feedback.csv
+2026-12-30 15:33:28 | INFO    | campus_pulse.file_loader | Loaded menu: 15 rows, 5 columns from menu.json
+2026-12-30 15:33:28 | INFO    | campus_pulse | Profiling completed | total detected field-level issues=15
+2026-12-30 15:33:28 | INFO    | campus_pulse | [Step 3-4/9] Validating and cleaning sales, feedback, and menu master
+2026-12-30 15:33:28 | INFO    | campus_pulse | Cleaning & validation completed | sales: accepted=144, rejected=8 | feedback: accepted=48, rejected=5 | menu: accepted=15
+2026-12-30 15:33:28 | INFO    | campus_pulse | [Step 6/9] Loading validated and rejected records into SQLite: C:\Users\mohan\AppData\Local\Temp\pytest-of-mohan\pytest-0\test_repeated_pipeline_executi0\idempotent.db
+2026-12-30 15:33:28 | INFO    | campus_pulse.database | Initialized SQLite schema from schema.sql
+2026-12-30 15:33:28 | INFO    | campus_pulse.database | Run run_20261230_100328_109513 committed: menu=15, sales=144, feedback=48, rejected=13
+2026-12-30 15:33:28 | INFO    | campus_pulse | Database load verified (run_id=run_20261230_100328_109513) | menu=15, sales=144, feedback=48, rejected=13, total_revenue=INR 240495.00
+2026-12-30 15:33:28 | INFO    | campus_pulse | [Step 7/9] Executing business analysis and SQL cross-verification
+2026-12-30 15:33:28 | INFO    | campus_pulse | Analysis completed | SQL cross-verification passed=True
+2026-12-30 15:33:28 | INFO    | campus_pulse | PIPELINE COMPLETED SUCCESSFULLY in 0.24 seconds (run_id=run_20261230_100328_109513)
+2026-12-30 15:33:28 | INFO    | campus_pulse.database | Initialized SQLite schema from schema.sql
+2026-12-30 15:33:28 | INFO    | campus_pulse.file_loader | Loaded menu: 15 rows, 5 columns from menu.json
+2026-12-30 15:33:28 | INFO    | campus_pulse.file_loader | Loaded menu: 15 rows, 5 columns from menu.json
+2026-12-30 15:33:28 | INFO    | campus_pulse.file_loader | Loaded menu: 15 rows, 5 columns from menu.json
+2026-12-30 15:33:28 | INFO    | campus_pulse.file_loader | Loaded menu: 15 rows, 5 columns from menu.json
+2026-12-30 15:33:28 | INFO    | campus_pulse.file_loader | Loaded menu: 15 rows, 5 columns from menu.json
+2026-12-30 15:33:28 | INFO    | campus_pulse.file_loader | Loaded menu: 15 rows, 5 columns from menu.json
+2026-12-30 15:33:31 | INFO    | campus_pulse | ============================================================
+2026-12-30 15:33:31 | INFO    | campus_pulse | PIPELINE STARTED – Campus Pulse End-to-End Workflow
+2026-12-30 15:33:31 | INFO    | campus_pulse | ============================================================
+2026-12-30 15:33:31 | INFO    | campus_pulse | [Step 1/9] Loading raw datasets from D:\Campus_Pulse\data\raw
+2026-12-30 15:33:31 | INFO    | campus_pulse.file_loader | Loaded sales: 152 rows, 10 columns from sales.csv
+2026-12-30 15:33:31 | INFO    | campus_pulse.file_loader | Loaded feedback: 53 rows, 6 columns from feedback.csv
+2026-12-30 15:33:31 | INFO    | campus_pulse.file_loader | Loaded menu: 15 rows, 5 columns from menu.json
+2026-12-30 15:33:31 | INFO    | campus_pulse | Files loaded successfully | original counts: menu=15, sales=152, feedback=53
+2026-12-30 15:33:31 | INFO    | campus_pulse | [Step 2/9] Profiling raw datasets (non-destructive)
+2026-12-30 15:33:31 | INFO    | campus_pulse.file_loader | Loaded sales: 152 rows, 10 columns from sales.csv
+2026-12-30 15:33:31 | INFO    | campus_pulse.file_loader | Loaded feedback: 53 rows, 6 columns from feedback.csv
+2026-12-30 15:33:31 | INFO    | campus_pulse.file_loader | Loaded menu: 15 rows, 5 columns from menu.json
+2026-12-30 15:33:31 | INFO    | campus_pulse.data_profiler | Saved profiling outputs to D:\Campus_Pulse\output\reports
+2026-12-30 15:33:31 | INFO    | campus_pulse | Profiling completed | total detected field-level issues=15
+2026-12-30 15:33:31 | INFO    | campus_pulse | [Step 3-4/9] Validating and cleaning sales, feedback, and menu master
+2026-12-30 15:33:31 | INFO    | campus_pulse | Cleaning & validation completed | sales: accepted=144, rejected=8 | feedback: accepted=48, rejected=5 | menu: accepted=15
+2026-12-30 15:33:31 | INFO    | campus_pulse | [Step 5/9] Saving processed and rejected datasets
+2026-12-30 15:33:31 | INFO    | campus_pulse | Saved processed CSVs to D:\Campus_Pulse\data\processed and rejected CSVs to D:\Campus_Pulse\data\rejected
+2026-12-30 15:33:31 | INFO    | campus_pulse | [Step 6/9] Loading validated and rejected records into SQLite: D:\Campus_Pulse\database\campus_pulse.db
+2026-12-30 15:33:31 | INFO    | campus_pulse.database | Initialized SQLite schema from schema.sql
+2026-12-30 15:33:31 | INFO    | campus_pulse.database | Run run_20261230_100331_368b3e committed: menu=15, sales=144, feedback=48, rejected=13
+2026-12-30 15:33:31 | INFO    | campus_pulse | Database load verified (run_id=run_20261230_100331_368b3e) | menu=15, sales=144, feedback=48, rejected=13, total_revenue=INR 240495.00
+2026-12-30 15:33:31 | INFO    | campus_pulse | [Step 7/9] Executing business analysis and SQL cross-verification
+2026-12-30 15:33:31 | INFO    | campus_pulse.analysis | Saved all Phase 7 analytical reports to D:\Campus_Pulse\output\reports
+2026-12-30 15:33:31 | INFO    | campus_pulse | Analysis completed | SQL cross-verification passed=True
+2026-12-30 15:33:31 | INFO    | campus_pulse | [Step 8/9] Generating analytical charts in D:\Campus_Pulse\output\charts
+2026-12-30 15:33:31 | INFO    | campus_pulse.visuals | Saved chart: D:\Campus_Pulse\output\charts\top_selling_items.png
+2026-12-30 15:33:32 | INFO    | campus_pulse.visuals | Saved chart: D:\Campus_Pulse\output\charts\daily_sales_trend.png
+2026-12-30 15:33:32 | INFO    | campus_pulse.visuals | Saved chart: D:\Campus_Pulse\output\charts\category_revenue.png
+2026-12-30 15:33:32 | INFO    | campus_pulse.visuals | Saved chart: D:\Campus_Pulse\output\charts\food_wastage.png
+2026-12-30 15:33:33 | INFO    | campus_pulse.visuals | Saved chart: D:\Campus_Pulse\output\charts\waiting_time_rating.png
+2026-12-30 15:33:33 | INFO    | campus_pulse | Chart generation completed | 5 PNG charts saved
+2026-12-30 15:33:33 | INFO    | campus_pulse | [Step 9/9] Generating HTML, PDF, and CSV reports in D:\Campus_Pulse\output\reports
+2026-12-30 15:33:33 | INFO    | campus_pulse.report_generator | Saved summary CSV: D:\Campus_Pulse\output\reports\analysis_summary.csv
+2026-12-30 15:33:33 | INFO    | campus_pulse.report_generator | Saved HTML report: D:\Campus_Pulse\output\reports\campus_pulse_report.html
+2026-12-30 15:33:33 | INFO    | campus_pulse.report_generator | Saved PDF report: D:\Campus_Pulse\output\reports\campus_pulse_report.pdf
+2026-12-30 15:33:33 | INFO    | campus_pulse | Report generation completed | outputs=['html', 'pdf', 'csv']
+2026-12-30 15:33:33 | INFO    | campus_pulse | PIPELINE COMPLETED SUCCESSFULLY in 2.89 seconds (run_id=run_20261230_100331_368b3e)
+2026-12-30 15:34:18 | INFO    | campus_pulse | ============================================================
+2026-12-30 15:34:18 | INFO    | campus_pulse | PIPELINE STARTED – Campus Pulse End-to-End Workflow
+2026-12-30 15:34:18 | INFO    | campus_pulse | ============================================================
+2026-12-30 15:34:18 | INFO    | campus_pulse | [Step 1/9] Loading raw datasets from D:\Campus_Pulse\data\raw
+2026-12-30 15:34:18 | INFO    | campus_pulse.file_loader | Loaded sales: 152 rows, 10 columns from sales.csv
+2026-12-30 15:34:18 | INFO    | campus_pulse.file_loader | Loaded feedback: 53 rows, 6 columns from feedback.csv
+2026-12-30 15:34:18 | INFO    | campus_pulse.file_loader | Loaded menu: 15 rows, 5 columns from menu.json
+2026-12-30 15:34:18 | INFO    | campus_pulse | Files loaded successfully | original counts: menu=15, sales=152, feedback=53
+2026-12-30 15:34:18 | INFO    | campus_pulse | [Step 2/9] Profiling raw datasets (non-destructive)
+2026-12-30 15:34:18 | INFO    | campus_pulse.file_loader | Loaded sales: 152 rows, 10 columns from sales.csv
+2026-12-30 15:34:18 | INFO    | campus_pulse.file_loader | Loaded feedback: 53 rows, 6 columns from feedback.csv
+2026-12-30 15:34:18 | INFO    | campus_pulse.file_loader | Loaded menu: 15 rows, 5 columns from menu.json
+2026-12-30 15:34:18 | INFO    | campus_pulse.data_profiler | Saved profiling outputs to D:\Campus_Pulse\output\reports
+2026-12-30 15:34:18 | INFO    | campus_pulse | Profiling completed | total detected field-level issues=15
+2026-12-30 15:34:18 | INFO    | campus_pulse | [Step 3-4/9] Validating and cleaning sales, feedback, and menu master
+2026-12-30 15:34:18 | INFO    | campus_pulse | Cleaning & validation completed | sales: accepted=144, rejected=8 | feedback: accepted=48, rejected=5 | menu: accepted=15
+2026-12-30 15:34:18 | INFO    | campus_pulse | [Step 5/9] Saving processed and rejected datasets
+2026-12-30 15:34:18 | INFO    | campus_pulse | Saved processed CSVs to D:\Campus_Pulse\data\processed and rejected CSVs to D:\Campus_Pulse\data\rejected
+2026-12-30 15:34:18 | INFO    | campus_pulse | [Step 6/9] Loading validated and rejected records into SQLite: D:\Campus_Pulse\database\campus_pulse.db
+2026-12-30 15:34:18 | INFO    | campus_pulse.database | Initialized SQLite schema from schema.sql
+2026-12-30 15:34:18 | INFO    | campus_pulse.database | Run run_20261230_100418_cba3a8 committed: menu=15, sales=144, feedback=48, rejected=13
+2026-12-30 15:34:18 | INFO    | campus_pulse | Database load verified (run_id=run_20261230_100418_cba3a8) | menu=15, sales=144, feedback=48, rejected=13, total_revenue=INR 240495.00
+2026-12-30 15:34:18 | INFO    | campus_pulse | [Step 7/9] Executing business analysis and SQL cross-verification
+2026-12-30 15:34:18 | INFO    | campus_pulse.analysis | Saved all Phase 7 analytical reports to D:\Campus_Pulse\output\reports
+2026-12-30 15:34:18 | INFO    | campus_pulse | Analysis completed | SQL cross-verification passed=True
+2026-12-30 15:34:18 | INFO    | campus_pulse | [Step 8/9] Generating analytical charts in D:\Campus_Pulse\output\charts
+2026-12-30 15:34:18 | INFO    | campus_pulse.visuals | Saved chart: D:\Campus_Pulse\output\charts\top_selling_items.png
+2026-12-30 15:34:19 | INFO    | campus_pulse.visuals | Saved chart: D:\Campus_Pulse\output\charts\daily_sales_trend.png
+2026-12-30 15:34:19 | INFO    | campus_pulse.visuals | Saved chart: D:\Campus_Pulse\output\charts\category_revenue.png
+2026-12-30 15:34:19 | INFO    | campus_pulse.visuals | Saved chart: D:\Campus_Pulse\output\charts\food_wastage.png
+2026-12-30 15:34:19 | INFO    | campus_pulse.visuals | Saved chart: D:\Campus_Pulse\output\charts\waiting_time_rating.png
+2026-12-30 15:34:19 | INFO    | campus_pulse | Chart generation completed | 5 PNG charts saved
+2026-12-30 15:34:19 | INFO    | campus_pulse | [Step 9/9] Generating HTML, PDF, and CSV reports in D:\Campus_Pulse\output\reports
+2026-12-30 15:34:19 | INFO    | campus_pulse.report_generator | Saved summary CSV: D:\Campus_Pulse\output\reports\analysis_summary.csv
+2026-12-30 15:34:19 | INFO    | campus_pulse.report_generator | Saved HTML report: D:\Campus_Pulse\output\reports\campus_pulse_report.html
+2026-12-30 15:34:20 | INFO    | campus_pulse.report_generator | Saved PDF report: D:\Campus_Pulse\output\reports\campus_pulse_report.pdf
+2026-12-30 15:34:20 | INFO    | campus_pulse | Report generation completed | outputs=['html', 'pdf', 'csv']
+2026-12-30 15:34:20 | INFO    | campus_pulse | PIPELINE COMPLETED SUCCESSFULLY in 1.72 seconds (run_id=run_20261230_100418_cba3a8)
+2026-12-30 15:34:32 | INFO    | campus_pulse | ============================================================
+2026-12-30 15:34:32 | INFO    | campus_pulse | PIPELINE STARTED – Campus Pulse End-to-End Workflow
+2026-12-30 15:34:32 | INFO    | campus_pulse | ============================================================
+2026-12-30 15:34:32 | INFO    | campus_pulse | [Step 1/9] Loading raw datasets from D:\Campus_Pulse\data\raw
+2026-12-30 15:34:32 | INFO    | campus_pulse.file_loader | Loaded sales: 152 rows, 10 columns from sales.csv
+2026-12-30 15:34:32 | INFO    | campus_pulse.file_loader | Loaded feedback: 53 rows, 6 columns from feedback.csv
+2026-12-30 15:34:32 | INFO    | campus_pulse.file_loader | Loaded menu: 15 rows, 5 columns from menu.json
+2026-12-30 15:34:32 | INFO    | campus_pulse | Files loaded successfully | original counts: menu=15, sales=152, feedback=53
+2026-12-30 15:34:32 | INFO    | campus_pulse | [Step 2/9] Profiling raw datasets (non-destructive)
+2026-12-30 15:34:32 | INFO    | campus_pulse.file_loader | Loaded sales: 152 rows, 10 columns from sales.csv
+2026-12-30 15:34:32 | INFO    | campus_pulse.file_loader | Loaded feedback: 53 rows, 6 columns from feedback.csv
+2026-12-30 15:34:32 | INFO    | campus_pulse.file_loader | Loaded menu: 15 rows, 5 columns from menu.json
+2026-12-30 15:34:32 | INFO    | campus_pulse | Profiling completed | total detected field-level issues=15
+2026-12-30 15:34:32 | INFO    | campus_pulse | [Step 3-4/9] Validating and cleaning sales, feedback, and menu master
+2026-12-30 15:34:32 | INFO    | campus_pulse | Cleaning & validation completed | sales: accepted=144, rejected=8 | feedback: accepted=48, rejected=5 | menu: accepted=15
+2026-12-30 15:34:32 | INFO    | campus_pulse | [Step 6/9] Loading validated and rejected records into SQLite: C:\Users\mohan\AppData\Local\Temp\pytest-of-mohan\pytest-1\test_repeated_pipeline_executi0\idempotent.db
+2026-12-30 15:34:32 | INFO    | campus_pulse.database | Initialized SQLite schema from schema.sql
+2026-12-30 15:34:32 | INFO    | campus_pulse.database | Run run_20261230_100432_e03511 committed: menu=15, sales=144, feedback=48, rejected=13
+2026-12-30 15:34:32 | INFO    | campus_pulse | Database load verified (run_id=run_20261230_100432_e03511) | menu=15, sales=144, feedback=48, rejected=13, total_revenue=INR 240495.00
+2026-12-30 15:34:32 | INFO    | campus_pulse | [Step 7/9] Executing business analysis and SQL cross-verification
+2026-12-30 15:34:32 | INFO    | campus_pulse | Analysis completed | SQL cross-verification passed=True
+2026-12-30 15:34:32 | INFO    | campus_pulse | PIPELINE COMPLETED SUCCESSFULLY in 0.20 seconds (run_id=run_20261230_100432_e03511)
+2026-12-30 15:34:32 | INFO    | campus_pulse | ============================================================
+2026-12-30 15:34:32 | INFO    | campus_pulse | PIPELINE STARTED – Campus Pulse End-to-End Workflow
+2026-12-30 15:34:32 | INFO    | campus_pulse | ============================================================
+2026-12-30 15:34:32 | INFO    | campus_pulse | [Step 1/9] Loading raw datasets from D:\Campus_Pulse\data\raw
+2026-12-30 15:34:32 | INFO    | campus_pulse.file_loader | Loaded sales: 152 rows, 10 columns from sales.csv
+2026-12-30 15:34:32 | INFO    | campus_pulse.file_loader | Loaded feedback: 53 rows, 6 columns from feedback.csv
+2026-12-30 15:34:32 | INFO    | campus_pulse.file_loader | Loaded menu: 15 rows, 5 columns from menu.json
+2026-12-30 15:34:32 | INFO    | campus_pulse | Files loaded successfully | original counts: menu=15, sales=152, feedback=53
+2026-12-30 15:34:32 | INFO    | campus_pulse | [Step 2/9] Profiling raw datasets (non-destructive)
+2026-12-30 15:34:32 | INFO    | campus_pulse.file_loader | Loaded sales: 152 rows, 10 columns from sales.csv
+2026-12-30 15:34:32 | INFO    | campus_pulse.file_loader | Loaded feedback: 53 rows, 6 columns from feedback.csv
+2026-12-30 15:34:32 | INFO    | campus_pulse.file_loader | Loaded menu: 15 rows, 5 columns from menu.json
+2026-12-30 15:34:32 | INFO    | campus_pulse | Profiling completed | total detected field-level issues=15
+2026-12-30 15:34:32 | INFO    | campus_pulse | [Step 3-4/9] Validating and cleaning sales, feedback, and menu master
+2026-12-30 15:34:32 | INFO    | campus_pulse | Cleaning & validation completed | sales: accepted=144, rejected=8 | feedback: accepted=48, rejected=5 | menu: accepted=15
+2026-12-30 15:34:32 | INFO    | campus_pulse | [Step 6/9] Loading validated and rejected records into SQLite: C:\Users\mohan\AppData\Local\Temp\pytest-of-mohan\pytest-1\test_repeated_pipeline_executi0\idempotent.db
+2026-12-30 15:34:32 | INFO    | campus_pulse.database | Initialized SQLite schema from schema.sql
+2026-12-30 15:34:32 | INFO    | campus_pulse.database | Run run_20261230_100432_ac48cc committed: menu=15, sales=144, feedback=48, rejected=13
+2026-12-30 15:34:32 | INFO    | campus_pulse | Database load verified (run_id=run_20261230_100432_ac48cc) | menu=15, sales=144, feedback=48, rejected=13, total_revenue=INR 240495.00
+2026-12-30 15:34:32 | INFO    | campus_pulse | [Step 7/9] Executing business analysis and SQL cross-verification
+2026-12-30 15:34:32 | INFO    | campus_pulse | Analysis completed | SQL cross-verification passed=True
+2026-12-30 15:34:32 | INFO    | campus_pulse | PIPELINE COMPLETED SUCCESSFULLY in 0.15 seconds (run_id=run_20261230_100432_ac48cc)
+2026-12-30 15:34:32 | INFO    | campus_pulse.database | Initialized SQLite schema from schema.sql
+2026-12-30 15:34:32 | INFO    | campus_pulse.file_loader | Loaded menu: 15 rows, 5 columns from menu.json
+2026-12-30 15:34:32 | INFO    | campus_pulse.file_loader | Loaded menu: 15 rows, 5 columns from menu.json
+2026-12-30 15:34:32 | INFO    | campus_pulse.file_loader | Loaded menu: 15 rows, 5 columns from menu.json
+2026-12-30 15:34:32 | INFO    | campus_pulse.file_loader | Loaded menu: 15 rows, 5 columns from menu.json
+2026-12-30 15:34:32 | INFO    | campus_pulse.file_loader | Loaded menu: 15 rows, 5 columns from menu.json
+2026-12-30 15:34:32 | INFO    | campus_pulse.file_loader | Loaded menu: 15 rows, 5 columns from menu.json
+2026-12-30 15:34:46 | INFO    | campus_pulse | ============================================================
+2026-12-30 15:34:46 | INFO    | campus_pulse | PIPELINE STARTED – Campus Pulse End-to-End Workflow
+2026-12-30 15:34:46 | INFO    | campus_pulse | ============================================================
+2026-12-30 15:34:46 | INFO    | campus_pulse | [Step 1/9] Loading raw datasets from D:\Campus_Pulse\data\raw
+2026-12-30 15:34:46 | INFO    | campus_pulse.file_loader | Loaded sales: 152 rows, 10 columns from sales.csv
+2026-12-30 15:34:46 | INFO    | campus_pulse.file_loader | Loaded feedback: 53 rows, 6 columns from feedback.csv
+2026-12-30 15:34:46 | INFO    | campus_pulse.file_loader | Loaded menu: 15 rows, 5 columns from menu.json
+2026-12-30 15:34:46 | INFO    | campus_pulse | Files loaded successfully | original counts: menu=15, sales=152, feedback=53
+2026-12-30 15:34:46 | INFO    | campus_pulse | [Step 2/9] Profiling raw datasets (non-destructive)
+2026-12-30 15:34:46 | INFO    | campus_pulse.file_loader | Loaded sales: 152 rows, 10 columns from sales.csv
+2026-12-30 15:34:46 | INFO    | campus_pulse.file_loader | Loaded feedback: 53 rows, 6 columns from feedback.csv
+2026-12-30 15:34:46 | INFO    | campus_pulse.file_loader | Loaded menu: 15 rows, 5 columns from menu.json
+2026-12-30 15:34:46 | INFO    | campus_pulse | Profiling completed | total detected field-level issues=15
+2026-12-30 15:34:46 | INFO    | campus_pulse | [Step 3-4/9] Validating and cleaning sales, feedback, and menu master
+2026-12-30 15:34:46 | INFO    | campus_pulse | Cleaning & validation completed | sales: accepted=144, rejected=8 | feedback: accepted=48, rejected=5 | menu: accepted=15
+2026-12-30 15:34:46 | INFO    | campus_pulse | [Step 6/9] Loading validated and rejected records into SQLite: C:\Users\mohan\AppData\Local\Temp\pytest-of-mohan\pytest-2\test_repeated_pipeline_executi0\idempotent.db
+2026-12-30 15:34:47 | INFO    | campus_pulse.database | Initialized SQLite schema from schema.sql
+2026-12-30 15:34:47 | INFO    | campus_pulse.database | Run run_20261230_100447_9b950e committed: menu=15, sales=144, feedback=48, rejected=13
+2026-12-30 15:34:47 | INFO    | campus_pulse | Database load verified (run_id=run_20261230_100447_9b950e) | menu=15, sales=144, feedback=48, rejected=13, total_revenue=INR 240495.00
+2026-12-30 15:34:47 | INFO    | campus_pulse | [Step 7/9] Executing business analysis and SQL cross-verification
+2026-12-30 15:34:47 | INFO    | campus_pulse | Analysis completed | SQL cross-verification passed=True
+2026-12-30 15:34:47 | INFO    | campus_pulse | PIPELINE COMPLETED SUCCESSFULLY in 0.22 seconds (run_id=run_20261230_100447_9b950e)
+2026-12-30 15:34:47 | INFO    | campus_pulse | ============================================================
+2026-12-30 15:34:47 | INFO    | campus_pulse | PIPELINE STARTED – Campus Pulse End-to-End Workflow
+2026-12-30 15:34:47 | INFO    | campus_pulse | ============================================================
+2026-12-30 15:34:47 | INFO    | campus_pulse | [Step 1/9] Loading raw datasets from D:\Campus_Pulse\data\raw
+2026-12-30 15:34:47 | INFO    | campus_pulse.file_loader | Loaded sales: 152 rows, 10 columns from sales.csv
+2026-12-30 15:34:47 | INFO    | campus_pulse.file_loader | Loaded feedback: 53 rows, 6 columns from feedback.csv
+2026-12-30 15:34:47 | INFO    | campus_pulse.file_loader | Loaded menu: 15 rows, 5 columns from menu.json
+2026-12-30 15:34:47 | INFO    | campus_pulse | Files loaded successfully | original counts: menu=15, sales=152, feedback=53
+2026-12-30 15:34:47 | INFO    | campus_pulse | [Step 2/9] Profiling raw datasets (non-destructive)
+2026-12-30 15:34:47 | INFO    | campus_pulse.file_loader | Loaded sales: 152 rows, 10 columns from sales.csv
+2026-12-30 15:34:47 | INFO    | campus_pulse.file_loader | Loaded feedback: 53 rows, 6 columns from feedback.csv
+2026-12-30 15:34:47 | INFO    | campus_pulse.file_loader | Loaded menu: 15 rows, 5 columns from menu.json
+2026-12-30 15:34:47 | INFO    | campus_pulse | Profiling completed | total detected field-level issues=15
+2026-12-30 15:34:47 | INFO    | campus_pulse | [Step 3-4/9] Validating and cleaning sales, feedback, and menu master
+2026-12-30 15:34:47 | INFO    | campus_pulse | Cleaning & validation completed | sales: accepted=144, rejected=8 | feedback: accepted=48, rejected=5 | menu: accepted=15
+2026-12-30 15:34:47 | INFO    | campus_pulse | [Step 6/9] Loading validated and rejected records into SQLite: C:\Users\mohan\AppData\Local\Temp\pytest-of-mohan\pytest-2\test_repeated_pipeline_executi0\idempotent.db
+2026-12-30 15:34:47 | INFO    | campus_pulse.database | Initialized SQLite schema from schema.sql
+2026-12-30 15:34:47 | INFO    | campus_pulse.database | Run run_20261230_100447_e27da0 committed: menu=15, sales=144, feedback=48, rejected=13
+2026-12-30 15:34:47 | INFO    | campus_pulse | Database load verified (run_id=run_20261230_100447_e27da0) | menu=15, sales=144, feedback=48, rejected=13, total_revenue=INR 240495.00
+2026-12-30 15:34:47 | INFO    | campus_pulse | [Step 7/9] Executing business analysis and SQL cross-verification
+2026-12-30 15:34:47 | INFO    | campus_pulse | Analysis completed | SQL cross-verification passed=True
+2026-12-30 15:34:47 | INFO    | campus_pulse | PIPELINE COMPLETED SUCCESSFULLY in 0.21 seconds (run_id=run_20261230_100447_e27da0)
+2026-12-30 15:34:47 | INFO    | campus_pulse.database | Initialized SQLite schema from schema.sql
+2026-12-30 15:34:47 | INFO    | campus_pulse.file_loader | Loaded menu: 15 rows, 5 columns from menu.json
+2026-12-30 15:34:47 | INFO    | campus_pulse.file_loader | Loaded menu: 15 rows, 5 columns from menu.json
+2026-12-30 15:34:47 | INFO    | campus_pulse.file_loader | Loaded menu: 15 rows, 5 columns from menu.json
+2026-12-30 15:34:47 | INFO    | campus_pulse.file_loader | Loaded menu: 15 rows, 5 columns from menu.json
+2026-12-30 15:34:47 | INFO    | campus_pulse.file_loader | Loaded menu: 15 rows, 5 columns from menu.json
+2026-12-30 15:34:47 | INFO    | campus_pulse.file_loader | Loaded menu: 15 rows, 5 columns from menu.json

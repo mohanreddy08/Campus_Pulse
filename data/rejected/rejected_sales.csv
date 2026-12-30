@@ -1,0 +1,9 @@
+transaction_id,order_date,order_time,item,category,quantity,unit_price,sold_quantity,prepared_quantity,time_slot,row_index,source_line,rejection_reason
+TXN0001,2026-11-02,07:08:00,Coffee,Beverages,29,15,29,40,Breakfast,144,146,Duplicate transaction_id 'TXN0001'
+TXN_BAD001,2026-11-05,12:20:00,,Meals,10,60,10,50,Lunch,145,147,Blank item name
+TXN_BAD002,2026-11-06,12:30:00,Veg Meals,Meals,-4,60,-4,50,Lunch,146,148,"Negative quantity (-4); Negative sold_quantity (-4); Duplicate observation for (order_date=2026-11-06, time_slot=Lunch, item=Veg Meals)"
+TXN_BAD003,2026/35/12,12:40:00,Chicken Biryani,Meals,5,110,5,50,Lunch,147,149,Invalid order_date '2026/35/12' (expected YYYY-MM-DD)
+TXN_BAD004,2026-11-07,13:00:00,Samosa,Snacks,8,-15,8,40,Lunch,148,150,Negative unit_price (-15.0)
+TXN_BAD005,2026-11-08,13:10:00,Tea,Beverages,5,10,5,3,Lunch,149,151,Sold quantity (5) exceeds prepared quantity (3)
+TXN_BAD006,2026-11-09,18:00:00,Coffee,Beverages,6,15,6,40,Night,150,152,"Invalid time_slot 'Night' (allowed: Breakfast, Lunch, Evening)"
+TXN_BAD007,2026-11-10,16:20:00,Sandwich,Snacks,5,,5,30,Evening,151,153,Invalid or missing unit_price ''

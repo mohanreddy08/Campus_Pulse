@@ -1,0 +1,6 @@
+item_id,item,category,standard_price,is_vegetarian,observations,total_quantity_sold,total_prepared_quantity,total_unsold_quantity,total_revenue_inr,unsold_retail_value_inr,stockout_risk_observations,avg_unit_price_inr,avg_sold_per_obs,revenue_share_pct,sell_through_rate_pct,waste_rate_pct,stockout_risk_rate_pct
+109,Tea,Beverages,10.0,1,15,927,1100,173,9270.0,1730.0,7,10.0,61.8,3.85,84.27,15.73,46.67
+113,Idli,Meals,30.0,1,10,623,725,102,18690.0,3060.0,6,30.0,62.3,7.77,85.93,14.07,60.0
+110,Coffee,Beverages,15.0,1,17,599,784,185,8985.0,2775.0,6,15.0,35.24,3.74,76.4,23.6,35.29
+106,Veg Puff,Snacks,20.0,1,17,584,757,173,11680.0,3460.0,7,20.0,34.35,4.86,77.15,22.85,41.18
+101,Veg Meals,Meals,60.0,1,8,515,553,38,30900.0,2280.0,5,60.0,64.38,12.85,93.13,6.87,62.5

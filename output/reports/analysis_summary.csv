@@ -1,0 +1,36 @@
+section,metric,value,unit
+Data Quality,Valid Sales Records,144,rows
+Data Quality,Valid Feedback Records,48,rows
+Data Quality,Menu Master Items,15,items
+Data Quality,Rejected Records (Total),13,rows
+Overall Sales,Total Revenue,240495.0,INR
+Overall Sales,Total Quantity Sold,6442,units
+Overall Sales,Average Unit Price (Record),36.39,INR
+Overall Sales,Weighted Avg Unit Price,37.33,INR
+Overall Sales,Best-Selling Item (Units),Tea,927 units
+Overall Sales,Highest-Revenue Item,Chicken Biryani,"INR 50,050.00"
+Overall Sales,Slow-Moving Item (Units),Fruit Bowl,132 units
+Daily Sales,Highest-Sales Day (Revenue),2026-11-09,"INR 23,575.00"
+Daily Sales,Highest-Sales Day (Units),2026-11-11,595 units
+Daily Sales,Average Daily Revenue,20041.25,INR/day
+Daily Sales,Average Daily Units Sold,536.83,units/day
+Time Slot,Highest-Demand Time Slot,Lunch,units & INR
+Category,Highest-Revenue Category,Meals,INR
+Food Wastage,Total Prepared Quantity,7822,units
+Food Wastage,Total Sold Quantity,6442,units
+Food Wastage,Total Unsold Quantity,1380,units
+Food Wastage,Overall Waste Rate,17.64,%
+Food Wastage,Overall Sell-Through Rate,82.36,%
+Food Wastage,Estimated Unsold Retail Value (Non-COGS),44205.0,INR
+Food Wastage,Stockout-Risk Observations (sold == prepared),70/144,48.61%
+Student Feedback,Average Rating,3.75,out of 5
+Student Feedback,Average Waiting Time,13.81,minutes
+Student Feedback,P90 Waiting Time,21.0,minutes
+Student Feedback,Wait vs. Rating Pearson r,-0.5856,correlation
+Student Feedback,Wait vs. Rating Spearman rho,-0.6404,rank corr.
+Student Feedback,Items Without Feedback,Fruit Bowl,coverage gap
+Observation,1. Revenue Concentration vs. Unit Volume Leaders,"Meals contributes 67.33% of total revenue (INR 161,935.00), led by Chicken Biryani (INR 50,050.00 from 455 units). In contrast, Tea leads by unit volume (927 units) but generates INR 9,270.00, while Fruit Bowl is the slowest mover (132 units, INR 3,960.00).",narrative
+Observation,2. Uneven Food Waste and Frequent Sell-Outs Across Slots,"Across all validated observations, 1,380 of 7,822 prepared units remained unsold (17.64% waste rate; estimated unsold retail value INR 44,205.00). Breakfast recorded the highest waste (634 unsold units, 23.34%), while Lunch hit full sell-out on 27 of 48 observations (overall sell-outs: 70/144, 48.61%).",narrative
+Observation,3. Longer Waiting Times Strongly Align with Lower Ratings,"Across n=48 valid student feedback responses (covering 14/15 items), average waiting time is 13.81 minutes (P90: 21.0 min) and average rating is 3.75/5. Students waiting <=10 minutes gave an average rating of 4.42 (n=12), versus 2.92 for waits >18 minutes (n=12; exploratory Pearson r=-0.59, Spearman rho=-0.64).",narrative
+Recommendation,"1. Rebalance Preparation Quantities by Time Slot (Cut High Waste, Buffer Sell-Outs)","Pilot a modest batch-size reduction during Breakfast—starting with the highest-leftover combination, Coffee in Breakfast (151 unsold units, 29.6% waste rate)—while gradually increasing safety buffers on chronically sold-out Lunch staples (27/48 sell-out observations). Track daily leftovers and sell-out times closely before making permanent cuts, as sell-outs mask true peak demand.",action
+Recommendation,2. Investigate Peak Queue Bottlenecks & Expand Feedback Coverage,"Because 12 of 48 responses reported waits >18 minutes (averaging 21.2 min and 2.92/5 rating), review kitchen prep sequencing and counter staffing for high-volume items to pull peak waits closer to <=10–15 minutes. Simultaneously, begin recording time_slot/transaction_id on feedback submissions and collect reviews for uncovered items (Fruit Bowl) so queue fixes can target the exact bottleneck slot.",action

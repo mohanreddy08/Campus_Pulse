@@ -1,0 +1,4 @@
+time_slot,observations,total_quantity_sold,total_prepared_quantity,total_unsold_quantity,total_revenue_inr,unsold_retail_value_inr,stockout_risk_observations,unit_share_pct,revenue_share_pct,sell_through_rate_pct,waste_rate_pct,stockout_risk_rate_pct
+Breakfast,48,2082,2716,634,45620.0,13685.0,20,32.32,18.97,76.66,23.34,41.67
+Lunch,48,2316,2639,323,148860.0,19005.0,27,35.95,61.9,87.76,12.24,56.25
+Evening,48,2044,2467,423,46015.0,11515.0,23,31.73,19.13,82.85,17.15,47.92

@@ -1,0 +1,466 @@
+{
+  "profiled_at_utc": "2026-12-30T10:04:18Z",
+  "mode": "non_destructive_raw_profiling",
+  "datasets": {
+    "menu": {
+      "dataset": "menu",
+      "row_count": 15,
+      "column_count": 5,
+      "columns": [
+        "item_id",
+        "item",
+        "category",
+        "standard_price",
+        "is_vegetarian"
+      ],
+      "raw_dtypes": {
+        "item_id": "int64",
+        "item": "str",
+        "category": "str",
+        "standard_price": "int64",
+        "is_vegetarian": "bool"
+      },
+      "missing_values": {
+        "item_id": 0,
+        "item": 0,
+        "category": 0,
+        "standard_price": 0,
+        "is_vegetarian": 0
+      },
+      "duplicate_ids": {
+        "id_column": "item_id",
+        "unique_non_blank_count": 15,
+        "duplicate_id_values": [],
+        "duplicate_extra_row_count": 0,
+        "duplicate_row_indices": []
+      },
+      "duplicate_items": {
+        "id_column": "item",
+        "unique_non_blank_count": 15,
+        "duplicate_id_values": [],
+        "duplicate_extra_row_count": 0,
+        "duplicate_row_indices": []
+      },
+      "unique_categories": [
+        "Beverages",
+        "Meals",
+        "Snacks"
+      ],
+      "category_counts": {
+        "Meals": 6,
+        "Snacks": 5,
+        "Beverages": 4
+      },
+      "vegetarian_counts": {
+        "True": 14,
+        "False": 1
+      },
+      "descriptive_stats": {
+        "standard_price": {
+          "valid_count": 15,
+          "min": 10.0,
+          "p25": 20.0,
+          "median": 30.0,
+          "mean": 41.33,
+          "p75": 55.0,
+          "p90": 81.0,
+          "max": 110.0,
+          "std": 29.31
+        }
+      },
+      "issue_count": 0
+    },
+    "sales": {
+      "dataset": "sales",
+      "row_count": 152,
+      "column_count": 10,
+      "columns": [
+        "transaction_id",
+        "order_date",
+        "order_time",
+        "item",
+        "category",
+        "quantity",
+        "unit_price",
+        "sold_quantity",
+        "prepared_quantity",
+        "time_slot"
+      ],
+      "raw_dtypes": {
+        "transaction_id": "str",
+        "order_date": "str",
+        "order_time": "str",
+        "item": "str",
+        "category": "str",
+        "quantity": "str",
+        "unit_price": "str",
+        "sold_quantity": "str",
+        "prepared_quantity": "str",
+        "time_slot": "str"
+      },
+      "missing_values": {
+        "transaction_id": 0,
+        "order_date": 0,
+        "order_time": 0,
+        "item": 1,
+        "category": 0,
+        "quantity": 0,
+        "unit_price": 1,
+        "sold_quantity": 0,
+        "prepared_quantity": 0,
+        "time_slot": 0
+      },
+      "duplicate_ids": {
+        "id_column": "transaction_id",
+        "unique_non_blank_count": 151,
+        "duplicate_id_values": [
+          "TXN0001"
+        ],
+        "duplicate_extra_row_count": 1,
+        "duplicate_row_indices": [
+          144
+        ]
+      },
+      "unique_categories": [
+        "Beverages",
+        "Meals",
+        "Snacks"
+      ],
+      "unexpected_categories": [],
+      "unique_time_slots": [
+        "Breakfast",
+        "Evening",
+        "Lunch",
+        "Night"
+      ],
+      "unexpected_time_slots": [
+        "Night"
+      ],
+      "valid_date_range": {
+        "min": "2026-11-02",
+        "max": "2026-11-13",
+        "unique_days": 12
+      },
+      "invalid_dates": [
+        {
+          "row_index": 147,
+          "record_id": "TXN_BAD003",
+          "raw_value": "2026/35/12"
+        }
+      ],
+      "invalid_times": [],
+      "invalid_numeric_counts": {
+        "quantity": 1,
+        "unit_price": 2,
+        "sold_quantity": 1,
+        "prepared_quantity": 0
+      },
+      "sold_exceeds_prepared_count": 1,
+      "quantity_sold_mismatch_count": 0,
+      "sellout_eq_prepared_non_dup_count": 70,
+      "leftover_lt_prepared_non_dup_count": 79,
+      "menu_items_with_no_sales": [],
+      "flagged_row_count": 8,
+      "clean_candidate_row_count": 144,
+      "issue_count": 10,
+      "descriptive_stats": {
+        "quantity": {
+          "valid_count": 150,
+          "min": 5.0,
+          "p25": 30.25,
+          "median": 40.0,
+          "mean": 43.21,
+          "p75": 58.0,
+          "p90": 67.1,
+          "max": 81.0,
+          "std": 17.69
+        },
+        "unit_price": {
+          "valid_count": 149,
+          "min": 10.0,
+          "p25": 15.0,
+          "median": 25.0,
+          "mean": 36.88,
+          "p75": 50.0,
+          "p90": 85.0,
+          "max": 110.0,
+          "std": 27.74
+        },
+        "sold_quantity": {
+          "valid_count": 150,
+          "min": 5.0,
+          "p25": 30.25,
+          "median": 40.0,
+          "mean": 43.21,
+          "p75": 58.0,
+          "p90": 67.1,
+          "max": 81.0,
+          "std": 17.69
+        },
+        "prepared_quantity": {
+          "valid_count": 151,
+          "min": 3.0,
+          "p25": 38.5,
+          "median": 55.0,
+          "mean": 53.54,
+          "p75": 63.0,
+          "p90": 76.0,
+          "max": 95.0,
+          "std": 17.93
+        }
+      }
+    },
+    "feedback": {
+      "dataset": "feedback",
+      "row_count": 53,
+      "column_count": 6,
+      "columns": [
+        "feedback_id",
+        "order_date",
+        "item",
+        "rating",
+        "wait_minutes",
+        "comment"
+      ],
+      "raw_dtypes": {
+        "feedback_id": "str",
+        "order_date": "str",
+        "item": "str",
+        "rating": "str",
+        "wait_minutes": "str",
+        "comment": "str"
+      },
+      "missing_values": {
+        "feedback_id": 0,
+        "order_date": 0,
+        "item": 1,
+        "rating": 0,
+        "wait_minutes": 0,
+        "comment": 0
+      },
+      "duplicate_ids": {
+        "id_column": "feedback_id",
+        "unique_non_blank_count": 52,
+        "duplicate_id_values": [
+          "FB001"
+        ],
+        "duplicate_extra_row_count": 1,
+        "duplicate_row_indices": [
+          48
+        ]
+      },
+      "valid_date_range": {
+        "min": "2026-11-02",
+        "max": "2026-11-13",
+        "unique_days": 12
+      },
+      "invalid_dates": [
+        {
+          "row_index": 51,
+          "record_id": "FB_BAD003",
+          "raw_value": "not-a-date"
+        }
+      ],
+      "invalid_numeric_counts": {
+        "rating": 1,
+        "wait_minutes": 1
+      },
+      "menu_items_with_no_feedback": [
+        "Fruit Bowl"
+      ],
+      "comment_value_counts": {
+        "Service was quick": 9,
+        "Good value": 9,
+        "Good quality": 8,
+        "Waiting time was high": 8,
+        "Need more variety": 7,
+        "Fresh and tasty": 7,
+        "Duplicate feedback ID": 1,
+        "Invalid rating": 1,
+        "Invalid waiting time": 1,
+        "Invalid date": 1,
+        "Missing item": 1
+      },
+      "flagged_row_count": 5,
+      "clean_candidate_row_count": 48,
+      "issue_count": 5,
+      "descriptive_stats": {
+        "rating": {
+          "valid_count": 51,
+          "min": 2.0,
+          "p25": 3.0,
+          "median": 4.0,
+          "mean": 3.75,
+          "p75": 4.0,
+          "p90": 5.0,
+          "max": 5.0,
+          "std": 0.87
+        },
+        "wait_minutes": {
+          "valid_count": 51,
+          "min": 2.0,
+          "p25": 8.5,
+          "median": 15.0,
+          "mean": 13.35,
+          "p75": 18.0,
+          "p90": 21.0,
+          "max": 24.0,
+          "std": 6.44
+        }
+      }
+    }
+  },
+  "total_issues": 15,
+  "issues": [
+    {
+      "dataset": "sales",
+      "row_index": 144,
+      "source_line_approx": 146,
+      "record_id": "TXN0001",
+      "field": "transaction_id",
+      "issue_type": "DUPLICATE_ID",
+      "raw_value": "TXN0001",
+      "detail": "Duplicate transaction_id 'TXN0001'"
+    },
+    {
+      "dataset": "sales",
+      "row_index": 145,
+      "source_line_approx": 147,
+      "record_id": "TXN_BAD001",
+      "field": "item",
+      "issue_type": "MISSING_ITEM",
+      "raw_value": "",
+      "detail": "Blank item name"
+    },
+    {
+      "dataset": "sales",
+      "row_index": 146,
+      "source_line_approx": 148,
+      "record_id": "TXN_BAD002",
+      "field": "quantity",
+      "issue_type": "NEGATIVE_VALUE",
+      "raw_value": "-4",
+      "detail": "quantity must be non-negative"
+    },
+    {
+      "dataset": "sales",
+      "row_index": 146,
+      "source_line_approx": 148,
+      "record_id": "TXN_BAD002",
+      "field": "sold_quantity",
+      "issue_type": "NEGATIVE_VALUE",
+      "raw_value": "-4",
+      "detail": "sold_quantity must be non-negative"
+    },
+    {
+      "dataset": "sales",
+      "row_index": 146,
+      "source_line_approx": 148,
+      "record_id": "TXN_BAD002",
+      "field": "(order_date,time_slot,item)",
+      "issue_type": "DUPLICATE_NATURAL_KEY",
+      "raw_value": "('2026-11-06', 'Lunch', 'Veg Meals')",
+      "detail": "Matches earlier row_index=52"
+    },
+    {
+      "dataset": "sales",
+      "row_index": 147,
+      "source_line_approx": 149,
+      "record_id": "TXN_BAD003",
+      "field": "order_date",
+      "issue_type": "INVALID_DATE",
+      "raw_value": "2026/35/12",
+      "detail": "Invalid date (expected strict YYYY-MM-DD)"
+    },
+    {
+      "dataset": "sales",
+      "row_index": 148,
+      "source_line_approx": 150,
+      "record_id": "TXN_BAD004",
+      "field": "unit_price",
+      "issue_type": "NEGATIVE_VALUE",
+      "raw_value": "-15",
+      "detail": "unit_price must be non-negative"
+    },
+    {
+      "dataset": "sales",
+      "row_index": 149,
+      "source_line_approx": 151,
+      "record_id": "TXN_BAD005",
+      "field": "sold_quantity",
+      "issue_type": "SOLD_EXCEEDS_PREPARED",
+      "raw_value": "sold=5, prepared=3",
+      "detail": "sold_quantity cannot exceed prepared_quantity"
+    },
+    {
+      "dataset": "sales",
+      "row_index": 150,
+      "source_line_approx": 152,
+      "record_id": "TXN_BAD006",
+      "field": "time_slot",
+      "issue_type": "INVALID_TIME_SLOT",
+      "raw_value": "Night",
+      "detail": "Allowed: ['Breakfast', 'Evening', 'Lunch']"
+    },
+    {
+      "dataset": "sales",
+      "row_index": 151,
+      "source_line_approx": 153,
+      "record_id": "TXN_BAD007",
+      "field": "unit_price",
+      "issue_type": "MISSING_NUMERIC",
+      "raw_value": "",
+      "detail": "unit_price is missing or non-numeric"
+    },
+    {
+      "dataset": "feedback",
+      "row_index": 48,
+      "source_line_approx": 50,
+      "record_id": "FB001",
+      "field": "feedback_id",
+      "issue_type": "DUPLICATE_ID",
+      "raw_value": "FB001",
+      "detail": "Duplicate feedback_id 'FB001'"
+    },
+    {
+      "dataset": "feedback",
+      "row_index": 49,
+      "source_line_approx": 51,
+      "record_id": "FB_BAD001",
+      "field": "rating",
+      "issue_type": "RATING_OUT_OF_RANGE",
+      "raw_value": "8",
+      "detail": "rating must be between 1 and 5"
+    },
+    {
+      "dataset": "feedback",
+      "row_index": 50,
+      "source_line_approx": 52,
+      "record_id": "FB_BAD002",
+      "field": "wait_minutes",
+      "issue_type": "NEGATIVE_VALUE",
+      "raw_value": "-3",
+      "detail": "wait_minutes must be non-negative"
+    },
+    {
+      "dataset": "feedback",
+      "row_index": 51,
+      "source_line_approx": 53,
+      "record_id": "FB_BAD003",
+      "field": "order_date",
+      "issue_type": "INVALID_DATE",
+      "raw_value": "not-a-date",
+      "detail": "Invalid date (expected strict YYYY-MM-DD)"
+    },
+    {
+      "dataset": "feedback",
+      "row_index": 52,
+      "source_line_approx": 54,
+      "record_id": "FB_BAD004",
+      "field": "item",
+      "issue_type": "MISSING_ITEM",
+      "raw_value": "",
+      "detail": "Blank item name"
+    }
+  ]
+}

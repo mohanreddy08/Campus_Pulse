@@ -1,0 +1,4 @@
+wait_bucket,feedback_count,avg_rating,median_rating,avg_wait_minutes
+Fast (<=10 min),12,4.42,4.5,4.83
+Moderate (11-18 min),24,3.83,4.0,14.62
+High (>18 min),12,2.92,3.0,21.17

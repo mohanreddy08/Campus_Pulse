@@ -1,0 +1,16 @@
+dataset,rejection_reason,occurrence_count
+sales,Blank item name,1
+sales,"Duplicate observation for (order_date=2026-11-06, time_slot=Lunch, item=Veg Meals)",1
+sales,Duplicate transaction_id 'TXN0001',1
+sales,Invalid or missing unit_price '',1
+sales,Invalid order_date '2026/35/12' (expected YYYY-MM-DD),1
+sales,"Invalid time_slot 'Night' (allowed: Breakfast, Lunch, Evening)",1
+sales,Negative quantity (-4),1
+sales,Negative sold_quantity (-4),1
+sales,Negative unit_price (-15.0),1
+sales,Sold quantity (5) exceeds prepared quantity (3),1
+feedback,Blank item name,1
+feedback,Duplicate feedback_id 'FB001',1
+feedback,Invalid order_date 'not-a-date' (expected YYYY-MM-DD),1
+feedback,Negative wait_minutes (-3.0),1
+feedback,Rating 8 out of valid range (1 to 5),1

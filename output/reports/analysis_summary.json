@@ -1,0 +1,292 @@
+{
+  "generated_at_utc": "2026-12-30T10:04:18Z",
+  "data_source": "database/campus_pulse.db (validated records only)",
+  "A_overall_sales": {
+    "total_revenue_inr": 240495.0,
+    "total_quantity_sold": 6442,
+    "total_valid_sales_records": 144,
+    "average_unit_price_per_record_inr": 36.39,
+    "weighted_average_unit_price_inr": 37.33,
+    "best_selling_item_by_units": {
+      "item": "Tea",
+      "quantity_sold": 927,
+      "revenue_inr": 9270.0
+    },
+    "slow_moving_item_by_units": {
+      "item": "Fruit Bowl",
+      "quantity_sold": 132,
+      "revenue_inr": 3960.0
+    },
+    "highest_revenue_item": {
+      "item": "Chicken Biryani",
+      "revenue_inr": 50050.0,
+      "quantity_sold": 455
+    },
+    "lowest_revenue_item": {
+      "item": "Fruit Bowl",
+      "revenue_inr": 3960.0,
+      "quantity_sold": 132
+    }
+  },
+  "B_item_rankings": {
+    "top_5_best_selling_by_units": [
+      {
+        "item": "Tea",
+        "category": "Beverages",
+        "total_quantity_sold": 927,
+        "total_revenue_inr": 9270.0,
+        "sell_through_rate_pct": 84.27
+      },
+      {
+        "item": "Idli",
+        "category": "Meals",
+        "total_quantity_sold": 623,
+        "total_revenue_inr": 18690.0,
+        "sell_through_rate_pct": 85.93
+      },
+      {
+        "item": "Coffee",
+        "category": "Beverages",
+        "total_quantity_sold": 599,
+        "total_revenue_inr": 8985.0,
+        "sell_through_rate_pct": 76.4
+      },
+      {
+        "item": "Veg Puff",
+        "category": "Snacks",
+        "total_quantity_sold": 584,
+        "total_revenue_inr": 11680.0,
+        "sell_through_rate_pct": 77.15
+      },
+      {
+        "item": "Veg Meals",
+        "category": "Meals",
+        "total_quantity_sold": 515,
+        "total_revenue_inr": 30900.0,
+        "sell_through_rate_pct": 93.13
+      }
+    ],
+    "bottom_5_slow_moving_by_units": [
+      {
+        "item": "Fruit Bowl",
+        "category": "Snacks",
+        "total_quantity_sold": 132,
+        "total_revenue_inr": 3960.0,
+        "waste_rate_pct": 25.0
+      },
+      {
+        "item": "Sandwich",
+        "category": "Snacks",
+        "total_quantity_sold": 232,
+        "total_revenue_inr": 8120.0,
+        "waste_rate_pct": 20.0
+      },
+      {
+        "item": "Dosa",
+        "category": "Meals",
+        "total_quantity_sold": 253,
+        "total_revenue_inr": 10120.0,
+        "waste_rate_pct": 30.49
+      },
+      {
+        "item": "Noodles",
+        "category": "Snacks",
+        "total_quantity_sold": 262,
+        "total_revenue_inr": 13100.0,
+        "waste_rate_pct": 25.99
+      },
+      {
+        "item": "Fried Rice",
+        "category": "Meals",
+        "total_quantity_sold": 316,
+        "total_revenue_inr": 23700.0,
+        "waste_rate_pct": 14.59
+      }
+    ]
+  },
+  "C_time_slot_analysis": {
+    "highest_demand_slot_by_units": "Lunch",
+    "highest_demand_slot_by_revenue": "Lunch",
+    "slots": [
+      {
+        "time_slot": "Breakfast",
+        "observations": 48,
+        "total_quantity_sold": 2082,
+        "total_prepared_quantity": 2716,
+        "total_unsold_quantity": 634,
+        "total_revenue_inr": 45620.0,
+        "unsold_retail_value_inr": 13685.0,
+        "stockout_risk_observations": 20,
+        "unit_share_pct": 32.32,
+        "revenue_share_pct": 18.97,
+        "sell_through_rate_pct": 76.66,
+        "waste_rate_pct": 23.34,
+        "stockout_risk_rate_pct": 41.67
+      },
+      {
+        "time_slot": "Lunch",
+        "observations": 48,
+        "total_quantity_sold": 2316,
+        "total_prepared_quantity": 2639,
+        "total_unsold_quantity": 323,
+        "total_revenue_inr": 148860.0,
+        "unsold_retail_value_inr": 19005.0,
+        "stockout_risk_observations": 27,
+        "unit_share_pct": 35.95,
+        "revenue_share_pct": 61.9,
+        "sell_through_rate_pct": 87.76,
+        "waste_rate_pct": 12.24,
+        "stockout_risk_rate_pct": 56.25
+      },
+      {
+        "time_slot": "Evening",
+        "observations": 48,
+        "total_quantity_sold": 2044,
+        "total_prepared_quantity": 2467,
+        "total_unsold_quantity": 423,
+        "total_revenue_inr": 46015.0,
+        "unsold_retail_value_inr": 11515.0,
+        "stockout_risk_observations": 23,
+        "unit_share_pct": 31.73,
+        "revenue_share_pct": 19.13,
+        "sell_through_rate_pct": 82.85,
+        "waste_rate_pct": 17.15,
+        "stockout_risk_rate_pct": 47.92
+      }
+    ]
+  },
+  "D_daily_analysis": {
+    "highest_sales_day_by_revenue": {
+      "order_date": "2026-11-09",
+      "day_of_week": "Monday",
+      "revenue_inr": 23575.0,
+      "units_sold": 560
+    },
+    "highest_sales_day_by_units": {
+      "order_date": "2026-11-11",
+      "day_of_week": "Wednesday",
+      "units_sold": 595,
+      "revenue_inr": 19880.0
+    },
+    "lowest_sales_day_by_revenue": {
+      "order_date": "2026-11-02",
+      "day_of_week": "Monday",
+      "revenue_inr": 14360.0,
+      "units_sold": 490
+    },
+    "trend_summary": {
+      "num_days": 12,
+      "avg_daily_revenue_inr": 20041.25,
+      "avg_daily_units_sold": 536.83,
+      "revenue_trend_slope_per_day_inr": 247.99,
+      "units_trend_slope_per_day": 4.27,
+      "weekday_avg_revenue_inr": 19551.0,
+      "weekend_avg_revenue_inr": 22492.5,
+      "weekday_avg_units": 539.0,
+      "weekend_avg_units": 526.0
+    }
+  },
+  "E_category_analysis": {
+    "highest_revenue_category": "Meals",
+    "categories": [
+      {
+        "category": "Meals",
+        "observations": 50,
+        "total_quantity_sold": 2497,
+        "total_prepared_quantity": 2916,
+        "total_unsold_quantity": 419,
+        "total_revenue_inr": 161935.0,
+        "unsold_retail_value_inr": 24070.0,
+        "stockout_risk_observations": 29,
+        "revenue_share_pct": 67.33,
+        "waste_rate_pct": 14.37,
+        "sell_through_rate_pct": 85.63
+      },
+      {
+        "category": "Snacks",
+        "observations": 45,
+        "total_quantity_sold": 1724,
+        "total_prepared_quantity": 2210,
+        "total_unsold_quantity": 486,
+        "total_revenue_inr": 44570.0,
+        "unsold_retail_value_inr": 13195.0,
+        "stockout_risk_observations": 21,
+        "revenue_share_pct": 18.53,
+        "waste_rate_pct": 21.99,
+        "sell_through_rate_pct": 78.01
+      },
+      {
+        "category": "Beverages",
+        "observations": 49,
+        "total_quantity_sold": 2221,
+        "total_prepared_quantity": 2696,
+        "total_unsold_quantity": 475,
+        "total_revenue_inr": 33990.0,
+        "unsold_retail_value_inr": 6940.0,
+        "stockout_risk_observations": 20,
+        "revenue_share_pct": 14.13,
+        "waste_rate_pct": 17.62,
+        "sell_through_rate_pct": 82.38
+      }
+    ]
+  },
+  "F_food_wastage": {
+    "total_observations": 144,
+    "total_prepared_quantity": 7822,
+    "total_sold_quantity": 6442,
+    "total_unsold_quantity": 1380,
+    "overall_waste_rate_pct": 17.64,
+    "overall_sell_through_rate_pct": 82.36,
+    "estimated_unsold_retail_value_inr": 44205.0,
+    "stockout_risk_observations": 70,
+    "stockout_risk_rate_pct": 48.61,
+    "leftover_observations": 74,
+    "note": "Estimated unsold retail value uses unit selling price, not recipe cost/COGS. Observations with sold_quantity == prepared_quantity indicate potential demand censoring."
+  },
+  "G_student_feedback": {
+    "total_valid_feedback_rows": 48,
+    "items_with_feedback": 14,
+    "items_without_feedback": [
+      "Fruit Bowl"
+    ],
+    "average_rating": 3.75,
+    "median_rating": 4.0,
+    "std_rating": 0.89,
+    "min_rating": 2,
+    "max_rating": 5,
+    "average_wait_minutes": 13.81,
+    "median_wait_minutes": 15.0,
+    "p75_wait_minutes": 18.25,
+    "p90_wait_minutes": 21.0,
+    "std_wait_minutes": 6.36,
+    "min_wait_minutes": 2.0,
+    "max_wait_minutes": 24.0,
+    "wait_rating_pearson_r": -0.5856,
+    "wait_rating_spearman_rho": -0.6404,
+    "comment_counts": {
+      "Good value": 9,
+      "Service was quick": 9,
+      "Good quality": 8,
+      "Waiting time was high": 8,
+      "Need more variety": 7,
+      "Fresh and tasty": 7
+    },
+    "exploratory_caveat": "Correlation is exploratory on n=48 feedback rows; feedback lacks time_slot and transaction_id so it cannot be linked to specific service slots."
+  },
+  "sql_verification": {
+    "all_passed": true,
+    "checks": {
+      "overall_records": true,
+      "overall_quantity": true,
+      "overall_prepared": true,
+      "overall_unsold": true,
+      "overall_revenue": true,
+      "category_revenue": true,
+      "time_slot_units": true,
+      "daily_revenue": true,
+      "feedback_count": true,
+      "feedback_avg_rating": true,
+      "feedback_avg_wait": true
+    }
+  }
+}

@@ -1,0 +1,6 @@
+2026-12-30 15:20:05 | INFO    | campus_pulse.database | Initialized SQLite schema from schema.sql
+2026-12-30 15:20:05 | INFO    | campus_pulse.file_loader | Loaded menu: 15 rows, 5 columns from menu.json
+2026-12-30 15:20:05 | INFO    | campus_pulse.database | Run run_20261230_095005_27f1af committed: menu=15, sales=144, feedback=48, rejected=13
+2026-12-30 15:20:06 | INFO    | campus_pulse.database | Initialized SQLite schema from schema.sql
+2026-12-30 15:20:06 | INFO    | campus_pulse.file_loader | Loaded menu: 15 rows, 5 columns from menu.json
+2026-12-30 15:20:06 | INFO    | campus_pulse.database | Run run_20261230_095006_7320fc committed: menu=15, sales=144, feedback=48, rejected=13

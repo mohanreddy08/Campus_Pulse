@@ -1,0 +1,19 @@
+item_id,item,category,time_slot,observations,total_prepared_quantity,total_sold_quantity,total_unsold_quantity,unsold_retail_value_inr,stockout_risk_observations,waste_rate_pct,sell_through_rate_pct,stockout_risk_rate_pct
+110,Coffee,Beverages,Breakfast,11,511,360,151,2265.0,4,29.55,70.45,36.36
+109,Tea,Beverages,Breakfast,9,699,551,148,1480.0,3,21.17,78.83,33.33
+106,Veg Puff,Snacks,Breakfast,9,417,295,122,2440.0,4,29.26,70.74,44.44
+105,Samosa,Snacks,Evening,8,633,514,119,1785.0,3,18.8,81.2,37.5
+114,Dosa,Meals,Breakfast,9,364,253,111,4440.0,3,30.49,69.51,33.33
+113,Idli,Meals,Breakfast,10,725,623,102,3060.0,6,14.07,85.93,60.0
+112,Buttermilk,Beverages,Lunch,9,426,328,98,1960.0,3,23.0,77.0,33.33
+108,Noodles,Snacks,Evening,8,354,262,92,4600.0,4,25.99,74.01,50.0
+103,Veg Biryani,Meals,Lunch,9,427,335,92,7820.0,6,21.55,78.45,66.67
+107,Sandwich,Snacks,Evening,7,290,232,58,2030.0,4,20.0,80.0,57.14
+104,Fried Rice,Meals,Lunch,7,370,316,54,4050.0,3,14.59,85.41,42.86
+106,Veg Puff,Snacks,Evening,8,340,289,51,1020.0,3,15.0,85.0,37.5
+115,Fruit Bowl,Snacks,Evening,5,176,132,44,1320.0,3,25.0,75.0,60.0
+101,Veg Meals,Meals,Lunch,8,553,515,38,2280.0,5,6.87,93.13,62.5
+110,Coffee,Beverages,Evening,6,273,239,34,510.0,2,12.45,87.55,33.33
+109,Tea,Beverages,Evening,6,401,376,25,250.0,4,6.23,93.77,66.67
+102,Chicken Biryani,Meals,Lunch,7,477,455,22,2420.0,6,4.61,95.39,85.71
+111,Lemon Juice,Beverages,Lunch,8,386,367,19,475.0,4,4.92,95.08,50.0

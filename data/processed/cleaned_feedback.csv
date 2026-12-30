@@ -1,0 +1,49 @@
+feedback_id,order_date,item_id,item,rating,wait_minutes,comment
+FB001,2026-11-08,114,Dosa,5,15,Service was quick
+FB002,2026-11-13,109,Tea,3,21,Good value
+FB003,2026-11-05,105,Samosa,4,15,Good quality
+FB004,2026-11-08,106,Veg Puff,4,23,Service was quick
+FB005,2026-11-04,114,Dosa,3,16,Need more variety
+FB006,2026-11-10,101,Veg Meals,5,14,Need more variety
+FB007,2026-11-12,101,Veg Meals,5,4,Fresh and tasty
+FB008,2026-11-09,103,Veg Biryani,4,3,Good value
+FB009,2026-11-07,104,Fried Rice,4,16,Waiting time was high
+FB010,2026-11-08,105,Samosa,4,15,Good quality
+FB011,2026-11-09,101,Veg Meals,2,19,Waiting time was high
+FB012,2026-11-05,111,Lemon Juice,3,4,Good quality
+FB013,2026-11-05,104,Fried Rice,5,2,Fresh and tasty
+FB014,2026-11-05,103,Veg Biryani,3,17,Need more variety
+FB015,2026-11-05,108,Noodles,3,24,Waiting time was high
+FB016,2026-11-04,110,Coffee,2,21,Fresh and tasty
+FB017,2026-11-06,102,Chicken Biryani,2,20,Waiting time was high
+FB018,2026-11-11,111,Lemon Juice,4,14,Service was quick
+FB019,2026-11-05,102,Chicken Biryani,3,20,Good quality
+FB020,2026-11-13,113,Idli,5,11,Good quality
+FB021,2026-11-11,113,Idli,4,3,Need more variety
+FB022,2026-11-08,111,Lemon Juice,3,13,Need more variety
+FB023,2026-11-12,106,Veg Puff,5,2,Good value
+FB024,2026-11-03,107,Sandwich,4,13,Service was quick
+FB025,2026-11-04,107,Sandwich,5,7,Service was quick
+FB026,2026-11-06,110,Coffee,4,19,Good value
+FB027,2026-11-08,114,Dosa,3,20,Waiting time was high
+FB028,2026-11-05,114,Dosa,4,4,Good value
+FB029,2026-11-05,113,Idli,5,16,Need more variety
+FB030,2026-11-12,107,Sandwich,3,12,Good value
+FB031,2026-11-07,103,Veg Biryani,3,17,Waiting time was high
+FB032,2026-11-06,106,Veg Puff,5,10,Service was quick
+FB033,2026-11-06,109,Tea,5,2,Fresh and tasty
+FB034,2026-11-03,104,Fried Rice,4,15,Need more variety
+FB035,2026-11-05,112,Buttermilk,4,17,Good value
+FB036,2026-11-02,102,Chicken Biryani,3,11,Good value
+FB037,2026-11-13,104,Fried Rice,5,11,Waiting time was high
+FB038,2026-11-09,109,Tea,3,18,Good value
+FB039,2026-11-13,109,Tea,4,12,Service was quick
+FB040,2026-11-09,105,Samosa,4,11,Fresh and tasty
+FB041,2026-11-03,112,Buttermilk,4,8,Good quality
+FB042,2026-11-13,109,Tea,3,24,Fresh and tasty
+FB043,2026-11-05,112,Buttermilk,4,17,Service was quick
+FB044,2026-11-11,113,Idli,3,18,Good quality
+FB045,2026-11-05,105,Samosa,4,9,Fresh and tasty
+FB046,2026-11-06,101,Veg Meals,3,24,Waiting time was high
+FB047,2026-11-02,101,Veg Meals,3,19,Service was quick
+FB048,2026-11-04,111,Lemon Juice,3,17,Good quality

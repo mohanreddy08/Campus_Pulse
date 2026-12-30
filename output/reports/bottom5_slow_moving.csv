@@ -1,0 +1,6 @@
+item_id,item,category,standard_price,is_vegetarian,observations,total_quantity_sold,total_prepared_quantity,total_unsold_quantity,total_revenue_inr,unsold_retail_value_inr,stockout_risk_observations,avg_unit_price_inr,avg_sold_per_obs,revenue_share_pct,sell_through_rate_pct,waste_rate_pct,stockout_risk_rate_pct
+115,Fruit Bowl,Snacks,30.0,1,5,132,176,44,3960.0,1320.0,3,30.0,26.4,1.65,75.0,25.0,60.0
+107,Sandwich,Snacks,35.0,1,7,232,290,58,8120.0,2030.0,4,35.0,33.14,3.38,80.0,20.0,57.14
+114,Dosa,Meals,40.0,1,9,253,364,111,10120.0,4440.0,3,40.0,28.11,4.21,69.51,30.49,33.33
+108,Noodles,Snacks,50.0,1,8,262,354,92,13100.0,4600.0,4,50.0,32.75,5.45,74.01,25.99,50.0
+104,Fried Rice,Meals,75.0,1,7,316,370,54,23700.0,4050.0,3,75.0,45.14,9.85,85.41,14.59,42.86

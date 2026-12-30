@@ -12,36 +12,7 @@ __pycache__/
 .coverage
 htmlcov/
 
-# Local SQLite database files
-database/*.db
-database/*.db-journal
-database/*.db-wal
-database/*.db-shm
-database/*.sqlite
-database/*.sqlite3
-
-# Generated pipeline artifacts (raw data in data/raw/ stays tracked)
-data/processed/*.csv
-data/processed/*.json
-data/rejected/*.csv
-data/rejected/*.json
-# Keep generated PNG charts tracked for GitHub README preview
-!output/charts/*.png
-output/charts/*.svg
-output/reports/*.csv
-output/reports/*.json
-output/reports/*.html
-output/reports/*.md
-output/reports/*.xlsx
-output/reports/*.pdf
-output/logs/*.log
-output/logs/*.txt
-
-# Keep directory placeholder files
-!.gitkeep
-
-# IDE & OS files
-.vscode/
+# OS & temporary IDE noise
 .idea/
 .DS_Store
 Thumbs.db
@@ -50,3 +21,8 @@ desktop.ini
 # Environment secrets (none expected for local offline use)
 .env
 .env.*
+
+# SQLite temporary journal files (keep main campus_pulse.db tracked)
+database/*.db-journal
+database/*.db-wal
+database/*.db-shm

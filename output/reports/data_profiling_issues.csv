@@ -1,0 +1,16 @@
+dataset,row_index,source_line_approx,record_id,field,issue_type,raw_value,detail
+sales,144,146,TXN0001,transaction_id,DUPLICATE_ID,TXN0001,Duplicate transaction_id 'TXN0001'
+sales,145,147,TXN_BAD001,item,MISSING_ITEM,,Blank item name
+sales,146,148,TXN_BAD002,quantity,NEGATIVE_VALUE,-4,quantity must be non-negative
+sales,146,148,TXN_BAD002,sold_quantity,NEGATIVE_VALUE,-4,sold_quantity must be non-negative
+sales,146,148,TXN_BAD002,"(order_date,time_slot,item)",DUPLICATE_NATURAL_KEY,"('2026-11-06', 'Lunch', 'Veg Meals')",Matches earlier row_index=52
+sales,147,149,TXN_BAD003,order_date,INVALID_DATE,2026/35/12,Invalid date (expected strict YYYY-MM-DD)
+sales,148,150,TXN_BAD004,unit_price,NEGATIVE_VALUE,-15,unit_price must be non-negative
+sales,149,151,TXN_BAD005,sold_quantity,SOLD_EXCEEDS_PREPARED,"sold=5, prepared=3",sold_quantity cannot exceed prepared_quantity
+sales,150,152,TXN_BAD006,time_slot,INVALID_TIME_SLOT,Night,"Allowed: ['Breakfast', 'Evening', 'Lunch']"
+sales,151,153,TXN_BAD007,unit_price,MISSING_NUMERIC,,unit_price is missing or non-numeric
+feedback,48,50,FB001,feedback_id,DUPLICATE_ID,FB001,Duplicate feedback_id 'FB001'
+feedback,49,51,FB_BAD001,rating,RATING_OUT_OF_RANGE,8,rating must be between 1 and 5
+feedback,50,52,FB_BAD002,wait_minutes,NEGATIVE_VALUE,-3,wait_minutes must be non-negative
+feedback,51,53,FB_BAD003,order_date,INVALID_DATE,not-a-date,Invalid date (expected strict YYYY-MM-DD)
+feedback,52,54,FB_BAD004,item,MISSING_ITEM,,Blank item name

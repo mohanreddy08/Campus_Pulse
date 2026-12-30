@@ -1,0 +1,8 @@
+2026-12-30 15:16:35 | INFO    | campus_pulse.file_loader | Loaded sales: 152 rows, 10 columns from sales.csv
+2026-12-30 15:16:35 | INFO    | campus_pulse.file_loader | Loaded feedback: 53 rows, 6 columns from feedback.csv
+2026-12-30 15:16:35 | INFO    | campus_pulse.file_loader | Loaded menu: 15 rows, 5 columns from menu.json
+2026-12-30 15:16:36 | INFO    | campus_pulse.data_profiler | Saved profiling outputs to D:\Campus_Pulse\output\reports
+2026-12-30 15:16:55 | INFO    | campus_pulse.file_loader | Loaded sales: 152 rows, 10 columns from sales.csv
+2026-12-30 15:16:55 | INFO    | campus_pulse.file_loader | Loaded feedback: 53 rows, 6 columns from feedback.csv
+2026-12-30 15:16:55 | INFO    | campus_pulse.file_loader | Loaded menu: 15 rows, 5 columns from menu.json
+2026-12-30 15:16:55 | INFO    | campus_pulse.data_profiler | Saved profiling outputs to D:\Campus_Pulse\output\reports

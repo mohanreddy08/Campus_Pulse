@@ -1,0 +1,27 @@
+2026-12-30 15:29:40 | INFO    | campus_pulse.analysis | Saved all Phase 7 analytical reports to D:\Campus_Pulse\output\reports
+2026-12-30 15:29:40 | INFO    | campus_pulse.visuals | Saved chart: D:\Campus_Pulse\output\charts\top_selling_items.png
+2026-12-30 15:29:40 | INFO    | campus_pulse.visuals | Saved chart: D:\Campus_Pulse\output\charts\daily_sales_trend.png
+2026-12-30 15:29:41 | INFO    | campus_pulse.visuals | Saved chart: D:\Campus_Pulse\output\charts\category_revenue.png
+2026-12-30 15:29:41 | INFO    | campus_pulse.visuals | Saved chart: D:\Campus_Pulse\output\charts\food_wastage.png
+2026-12-30 15:29:42 | INFO    | campus_pulse.visuals | Saved chart: D:\Campus_Pulse\output\charts\waiting_time_rating.png
+2026-12-30 15:29:42 | INFO    | campus_pulse.report_generator | Saved summary CSV: D:\Campus_Pulse\output\reports\analysis_summary.csv
+2026-12-30 15:29:42 | INFO    | campus_pulse.report_generator | Saved HTML report: D:\Campus_Pulse\output\reports\campus_pulse_report.html
+2026-12-30 15:29:42 | INFO    | campus_pulse.report_generator | Saved PDF report: D:\Campus_Pulse\output\reports\campus_pulse_report.pdf
+2026-12-30 15:30:28 | INFO    | campus_pulse.analysis | Saved all Phase 7 analytical reports to D:\Campus_Pulse\output\reports
+2026-12-30 15:30:29 | INFO    | campus_pulse.visuals | Saved chart: D:\Campus_Pulse\output\charts\top_selling_items.png
+2026-12-30 15:30:29 | INFO    | campus_pulse.visuals | Saved chart: D:\Campus_Pulse\output\charts\daily_sales_trend.png
+2026-12-30 15:30:29 | INFO    | campus_pulse.visuals | Saved chart: D:\Campus_Pulse\output\charts\category_revenue.png
+2026-12-30 15:30:30 | INFO    | campus_pulse.visuals | Saved chart: D:\Campus_Pulse\output\charts\food_wastage.png
+2026-12-30 15:30:30 | INFO    | campus_pulse.visuals | Saved chart: D:\Campus_Pulse\output\charts\waiting_time_rating.png
+2026-12-30 15:30:30 | INFO    | campus_pulse.report_generator | Saved summary CSV: D:\Campus_Pulse\output\reports\analysis_summary.csv
+2026-12-30 15:30:30 | INFO    | campus_pulse.report_generator | Saved HTML report: D:\Campus_Pulse\output\reports\campus_pulse_report.html
+2026-12-30 15:30:31 | INFO    | campus_pulse.report_generator | Saved PDF report: D:\Campus_Pulse\output\reports\campus_pulse_report.pdf
+2026-12-30 15:30:56 | INFO    | campus_pulse.analysis | Saved all Phase 7 analytical reports to D:\Campus_Pulse\output\reports
+2026-12-30 15:30:57 | INFO    | campus_pulse.visuals | Saved chart: D:\Campus_Pulse\output\charts\top_selling_items.png
+2026-12-30 15:30:57 | INFO    | campus_pulse.visuals | Saved chart: D:\Campus_Pulse\output\charts\daily_sales_trend.png
+2026-12-30 15:30:57 | INFO    | campus_pulse.visuals | Saved chart: D:\Campus_Pulse\output\charts\category_revenue.png
+2026-12-30 15:30:58 | INFO    | campus_pulse.visuals | Saved chart: D:\Campus_Pulse\output\charts\food_wastage.png
+2026-12-30 15:30:58 | INFO    | campus_pulse.visuals | Saved chart: D:\Campus_Pulse\output\charts\waiting_time_rating.png
+2026-12-30 15:30:58 | INFO    | campus_pulse.report_generator | Saved summary CSV: D:\Campus_Pulse\output\reports\analysis_summary.csv
+2026-12-30 15:30:58 | INFO    | campus_pulse.report_generator | Saved HTML report: D:\Campus_Pulse\output\reports\campus_pulse_report.html
+2026-12-30 15:30:59 | INFO    | campus_pulse.report_generator | Saved PDF report: D:\Campus_Pulse\output\reports\campus_pulse_report.pdf

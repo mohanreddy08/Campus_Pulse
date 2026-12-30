@@ -1,0 +1,6 @@
+feedback_id,order_date,item,rating,wait_minutes,comment,row_index,source_line,rejection_reason
+FB001,2026-11-03,Tea,5,4,Duplicate feedback ID,48,50,Duplicate feedback_id 'FB001'
+FB_BAD001,2026-11-04,Veg Meals,8,5,Invalid rating,49,51,Rating 8 out of valid range (1 to 5)
+FB_BAD002,2026-11-05,Samosa,4,-3,Invalid waiting time,50,52,Negative wait_minutes (-3.0)
+FB_BAD003,not-a-date,Coffee,3,7,Invalid date,51,53,Invalid order_date 'not-a-date' (expected YYYY-MM-DD)
+FB_BAD004,2026-11-06,,4,6,Missing item,52,54,Blank item name

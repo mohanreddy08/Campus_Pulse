@@ -1,0 +1,4 @@
+category,observations,total_quantity_sold,total_prepared_quantity,total_unsold_quantity,total_revenue_inr,unsold_retail_value_inr,stockout_risk_observations,revenue_share_pct,waste_rate_pct,sell_through_rate_pct
+Meals,50,2497,2916,419,161935.0,24070.0,29,67.33,14.37,85.63
+Snacks,45,1724,2210,486,44570.0,13195.0,21,18.53,21.99,78.01
+Beverages,49,2221,2696,475,33990.0,6940.0,20,14.13,17.62,82.38
